@@ -1,0 +1,10 @@
+com.spicycorp.phonemanage.plugin.app-release-0 /Users/evinrevello/Documents/Spicy/Code/TakPhoneManager-OSS/app/build-types/release/res
+com.spicycorp.phonemanage.plugin.app-civ-1 /Users/evinrevello/Documents/Spicy/Code/TakPhoneManager-OSS/app/build/generated/res/pngs/civ/release
+com.spicycorp.phonemanage.plugin.app-civ-2 /Users/evinrevello/Documents/Spicy/Code/TakPhoneManager-OSS/app/build/generated/res/resValues/civ/release
+com.spicycorp.phonemanage.plugin.app-updated_navigation_xml-3 /Users/evinrevello/Documents/Spicy/Code/TakPhoneManager-OSS/app/build/generated/updated_navigation_xml/civRelease
+com.spicycorp.phonemanage.plugin.app-packageCivReleaseResources-4 /Users/evinrevello/Documents/Spicy/Code/TakPhoneManager-OSS/app/build/intermediates/incremental/civRelease/packageCivReleaseResources/merged.dir
+com.spicycorp.phonemanage.plugin.app-packageCivReleaseResources-5 /Users/evinrevello/Documents/Spicy/Code/TakPhoneManager-OSS/app/build/intermediates/incremental/civRelease/packageCivReleaseResources/stripped.dir
+com.spicycorp.phonemanage.plugin.app-civRelease-6 /Users/evinrevello/Documents/Spicy/Code/TakPhoneManager-OSS/app/build/intermediates/merged_res/civRelease/mergeCivReleaseResources
+com.spicycorp.phonemanage.plugin.app-civ-7 /Users/evinrevello/Documents/Spicy/Code/TakPhoneManager-OSS/app/src/civ/res
+com.spicycorp.phonemanage.plugin.app-civRelease-8 /Users/evinrevello/Documents/Spicy/Code/TakPhoneManager-OSS/app/src/civRelease/res
+com.spicycorp.phonemanage.plugin.app-main-9 /Users/evinrevello/Documents/Spicy/Code/TakPhoneManager-OSS/app/src/main/res

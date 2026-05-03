@@ -1,0 +1,58 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.spicycorp.phonemanage.oss.plugin"
+4    android:versionCode="1"
+5    android:versionName="1.0 () - [5.6.0]" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="21"
+9        android:targetSdkVersion="36" />
+10
+11    <!-- Android 11+ Package Visibility - Required for ATAK to discover plugin -->
+12    <queries>
+12-->/Users/evinrevello/Documents/Spicy/Code/TakPhoneManager-OSS/app/src/main/AndroidManifest.xml:6:5-9:15
+13        <package android:name="com.atakmap.app.civ" />
+13-->/Users/evinrevello/Documents/Spicy/Code/TakPhoneManager-OSS/app/src/main/AndroidManifest.xml:7:9-55
+13-->/Users/evinrevello/Documents/Spicy/Code/TakPhoneManager-OSS/app/src/main/AndroidManifest.xml:7:18-52
+14        <package android:name="com.atakmap.app" />
+14-->/Users/evinrevello/Documents/Spicy/Code/TakPhoneManager-OSS/app/src/main/AndroidManifest.xml:8:9-51
+14-->/Users/evinrevello/Documents/Spicy/Code/TakPhoneManager-OSS/app/src/main/AndroidManifest.xml:8:18-48
+15    </queries>
+16
+17    <application
+17-->/Users/evinrevello/Documents/Spicy/Code/TakPhoneManager-OSS/app/src/main/AndroidManifest.xml:11:5-28:19
+18        android:allowBackup="false"
+18-->/Users/evinrevello/Documents/Spicy/Code/TakPhoneManager-OSS/app/src/main/AndroidManifest.xml:12:9-36
+19        android:extractNativeLibs="true"
+20        android:icon="@drawable/ic_launcher"
+20-->/Users/evinrevello/Documents/Spicy/Code/TakPhoneManager-OSS/app/src/main/AndroidManifest.xml:13:9-45
+21        android:label="@string/app_name"
+21-->/Users/evinrevello/Documents/Spicy/Code/TakPhoneManager-OSS/app/src/main/AndroidManifest.xml:14:9-41
+22        android:theme="@style/AppTheme" >
+22-->/Users/evinrevello/Documents/Spicy/Code/TakPhoneManager-OSS/app/src/main/AndroidManifest.xml:15:9-40
+23
+24        <!-- ATAK Plugin API Version -->
+25        <meta-data
+26            android:name="plugin-api"
+26-->/Users/evinrevello/Documents/Spicy/Code/TakPhoneManager-OSS/app/src/main/AndroidManifest.xml:18:20-45
+27            android:value="com.atakmap.app@5.6.0.CIV" />
+27-->/Users/evinrevello/Documents/Spicy/Code/TakPhoneManager-OSS/app/src/main/AndroidManifest.xml:18:46-79
+28
+29        <!-- Required for ATAK plugin discovery -->
+30        <activity
+30-->/Users/evinrevello/Documents/Spicy/Code/TakPhoneManager-OSS/app/src/main/AndroidManifest.xml:21:9-27:20
+31            android:name="com.atakmap.app.component"
+31-->/Users/evinrevello/Documents/Spicy/Code/TakPhoneManager-OSS/app/src/main/AndroidManifest.xml:21:19-59
+32            android:exported="true" >
+32-->/Users/evinrevello/Documents/Spicy/Code/TakPhoneManager-OSS/app/src/main/AndroidManifest.xml:22:13-36
+33            <intent-filter android:label="@string/app_name" >
+33-->/Users/evinrevello/Documents/Spicy/Code/TakPhoneManager-OSS/app/src/main/AndroidManifest.xml:24:13-26:29
+33-->/Users/evinrevello/Documents/Spicy/Code/TakPhoneManager-OSS/app/src/main/AndroidManifest.xml:24:28-60
+34                <action android:name="com.atakmap.app.component" />
+34-->/Users/evinrevello/Documents/Spicy/Code/TakPhoneManager-OSS/app/src/main/AndroidManifest.xml:25:17-68
+34-->/Users/evinrevello/Documents/Spicy/Code/TakPhoneManager-OSS/app/src/main/AndroidManifest.xml:25:25-65
+35            </intent-filter>
+36        </activity>
+37    </application>
+38
+39</manifest>

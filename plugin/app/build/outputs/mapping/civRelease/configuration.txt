@@ -1,0 +1,101 @@
+# The proguard configuration file for the following section is /Users/evinrevello/Documents/Spicy/Code/TakPhoneManager-OSS/app/build/intermediates/aapt_proguard_file/civRelease/processCivReleaseResources/aapt_rules.txt
+-keep class com.atakmap.app.component { <init>(); }
+
+# End of content from /Users/evinrevello/Documents/Spicy/Code/TakPhoneManager-OSS/app/build/intermediates/aapt_proguard_file/civRelease/processCivReleaseResources/aapt_rules.txt
+# The proguard configuration file for the following section is /Users/evinrevello/Documents/Spicy/Code/TakPhoneManager-OSS/app/proguard-gradle.txt
+######################################################################
+## ATAK Plugin ProGuard Configuration for SDK 5.6.0
+## Based on SDK template - DO NOT remove System Section items
+######################################################################
+
+
+######################################################################
+## System Section - DO NOT MODIFY
+######################################################################
+
+-dontskipnonpubliclibraryclasses
+-dontshrink
+-dontoptimize
+
+# Keep line numbers for crash reports
+-renamesourcefileattribute SourceFile
+-keepattributes SourceFile,LineNumberTable
+
+# CRITICAL: Apply ATAK's obfuscation mapping
+# The takdev plugin replaces <atak.proguard.mapping> with the real mapping file
+# This remaps IServiceController -> gov.tak.api.plugin.a (etc.) to match Play Store ATAK
+-applymapping <atak.proguard.mapping>
+
+-keepattributes *Annotation*
+-keepattributes Signature, InnerClasses
+
+# Parcelable
+-keep class * implements android.os.Parcelable {
+  public static final android.os.Parcelable$Creator *;
+}
+
+# R class
+-keepclassmembers class **.R$* {
+    public static <fields>;
+}
+
+# Enums
+-keepclassmembers enum * {
+    public static **[] values();
+    public static ** valueOf(java.lang.String);
+}
+
+# Native methods
+-keepclasseswithmembernames class * {
+    native <methods>;
+}
+
+# SimpleXML
+-keepclassmembers class * {
+    @org.simpleframework.xml.* *;
+}
+
+# IPlugin and AbstractPluginTool keep rules
+-keep class * implements gov.tak.api.plugin.IPlugin {
+}
+-keep class * extends com.atak.plugins.impl.AbstractPluginTool {
+}
+-keep class * extends com.atak.plugins.impl.AbstractPlugin {
+}
+
+-keep class module-info
+
+# DontObfuscate annotation support
+-keep,allowobfuscation @interface gov.tak.api.annotation.DontObfuscate
+-keep @gov.tak.api.annotation.DontObfuscate class * {*;}
+-keepclassmembers class * {
+    @gov.tak.api.annotation.DontObfuscate *;
+}
+
+
+######################################################################
+## User Section - Plugin-Specific Rules
+######################################################################
+
+-repackageclasses atakplugin.TakPhoneManager
+
+# Keep all plugin classes
+-keep class com.spicycorp.phonemanage.** { *; }
+
+# Suppress warnings for SDK classes (provided at runtime, not bundled)
+-dontwarn gov.tak.**
+-dontwarn com.atak.**
+-dontwarn com.atakmap.**
+-dontwarn javax.**
+-dontwarn org.conscrypt.**
+-dontwarn org.bouncycastle.**
+-dontwarn org.openjsse.**
+-dontwarn androidx.tracing.**
+-dontwarn android.support.v4.app.**
+-dontwarn androidx.concurrent.futures.**
+-dontwarn androidx.interpolator.view.animation.**
+
+# End of content from /Users/evinrevello/Documents/Spicy/Code/TakPhoneManager-OSS/app/proguard-gradle.txt
+# The proguard configuration file for the following section is <unknown>
+
+# End of content from <unknown>

@@ -1,0 +1,8 @@
+<dependencies>
+  <compile
+      roots="__local_aars__:/Users/evinrevello/Documents/Spicy/Code/TakPhoneManager-OSS/app/libs/main.jar:unspecified@jar">
+    <dependency
+        name="__local_aars__:/Users/evinrevello/Documents/Spicy/Code/TakPhoneManager-OSS/app/libs/main.jar:unspecified@jar"
+        simpleName="__local_aars__:/Users/evinrevello/Documents/Spicy/Code/TakPhoneManager-OSS/app/libs/main.jar"/>
+  </compile>
+</dependencies>

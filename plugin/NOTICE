@@ -1,0 +1,5 @@
+TAK Phone Manager (OSS reference build)
+Copyright 2026 Spicy Corp.
+
+This is a UI reference implementation. The business-logic layer
+is intentionally stubbed.

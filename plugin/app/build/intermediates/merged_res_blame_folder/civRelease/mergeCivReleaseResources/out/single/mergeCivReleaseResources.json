@@ -1,0 +1,78 @@
+[
+    {
+        "merged": "com.spicycorp.phonemanage.plugin.app-civRelease-5:/layout_pm_chat_bubble.xml.flat",
+        "source": "com.spicycorp.phonemanage.plugin.app-main-8:/layout/pm_chat_bubble.xml"
+    },
+    {
+        "merged": "com.spicycorp.phonemanage.plugin.app-civRelease-5:/drawable_pm_button_outline_danger.xml.flat",
+        "source": "com.spicycorp.phonemanage.plugin.app-main-8:/drawable/pm_button_outline_danger.xml"
+    },
+    {
+        "merged": "com.spicycorp.phonemanage.plugin.app-civRelease-5:/layout_operator_pane.xml.flat",
+        "source": "com.spicycorp.phonemanage.plugin.app-main-8:/layout/operator_pane.xml"
+    },
+    {
+        "merged": "com.spicycorp.phonemanage.plugin.app-civRelease-5:/layout_pm_phones_list.xml.flat",
+        "source": "com.spicycorp.phonemanage.plugin.app-main-8:/layout/pm_phones_list.xml"
+    },
+    {
+        "merged": "com.spicycorp.phonemanage.plugin.app-civRelease-5:/drawable_pm_bubble_incoming.xml.flat",
+        "source": "com.spicycorp.phonemanage.plugin.app-main-8:/drawable/pm_bubble_incoming.xml"
+    },
+    {
+        "merged": "com.spicycorp.phonemanage.plugin.app-civRelease-5:/drawable_pm_button_outline.xml.flat",
+        "source": "com.spicycorp.phonemanage.plugin.app-main-8:/drawable/pm_button_outline.xml"
+    },
+    {
+        "merged": "com.spicycorp.phonemanage.plugin.app-civRelease-5:/layout_pm_provisioning.xml.flat",
+        "source": "com.spicycorp.phonemanage.plugin.app-main-8:/layout/pm_provisioning.xml"
+    },
+    {
+        "merged": "com.spicycorp.phonemanage.plugin.app-civRelease-5:/layout_pm_audit_entry.xml.flat",
+        "source": "com.spicycorp.phonemanage.plugin.app-main-8:/layout/pm_audit_entry.xml"
+    },
+    {
+        "merged": "com.spicycorp.phonemanage.plugin.app-civRelease-5:/drawable_pm_lens_toggle_unselected.xml.flat",
+        "source": "com.spicycorp.phonemanage.plugin.app-main-8:/drawable/pm_lens_toggle_unselected.xml"
+    },
+    {
+        "merged": "com.spicycorp.phonemanage.plugin.app-civRelease-5:/drawable_pm_card_outline.xml.flat",
+        "source": "com.spicycorp.phonemanage.plugin.app-main-8:/drawable/pm_card_outline.xml"
+    },
+    {
+        "merged": "com.spicycorp.phonemanage.plugin.app-civRelease-5:/drawable_pm_tab_active_underline.xml.flat",
+        "source": "com.spicycorp.phonemanage.plugin.app-main-8:/drawable/pm_tab_active_underline.xml"
+    },
+    {
+        "merged": "com.spicycorp.phonemanage.plugin.app-civRelease-5:/drawable_pm_bubble_outgoing.xml.flat",
+        "source": "com.spicycorp.phonemanage.plugin.app-main-8:/drawable/pm_bubble_outgoing.xml"
+    },
+    {
+        "merged": "com.spicycorp.phonemanage.plugin.app-civRelease-5:/drawable_ic_launcher.png.flat",
+        "source": "com.spicycorp.phonemanage.plugin.app-main-8:/drawable/ic_launcher.png"
+    },
+    {
+        "merged": "com.spicycorp.phonemanage.plugin.app-civRelease-5:/layout_pm_phone_detail.xml.flat",
+        "source": "com.spicycorp.phonemanage.plugin.app-main-8:/layout/pm_phone_detail.xml"
+    },
+    {
+        "merged": "com.spicycorp.phonemanage.plugin.app-civRelease-5:/drawable_pm_badge_active.xml.flat",
+        "source": "com.spicycorp.phonemanage.plugin.app-main-8:/drawable/pm_badge_active.xml"
+    },
+    {
+        "merged": "com.spicycorp.phonemanage.plugin.app-civRelease-5:/layout_pm_phone_list_item.xml.flat",
+        "source": "com.spicycorp.phonemanage.plugin.app-main-8:/layout/pm_phone_list_item.xml"
+    },
+    {
+        "merged": "com.spicycorp.phonemanage.plugin.app-civRelease-5:/drawable_pm_status_dot.xml.flat",
+        "source": "com.spicycorp.phonemanage.plugin.app-main-8:/drawable/pm_status_dot.xml"
+    },
+    {
+        "merged": "com.spicycorp.phonemanage.plugin.app-civRelease-5:/drawable_pm_lens_toggle_selected.xml.flat",
+        "source": "com.spicycorp.phonemanage.plugin.app-main-8:/drawable/pm_lens_toggle_selected.xml"
+    },
+    {
+        "merged": "com.spicycorp.phonemanage.plugin.app-civRelease-5:/drawable_pm_badge_inactive.xml.flat",
+        "source": "com.spicycorp.phonemanage.plugin.app-main-8:/drawable/pm_badge_inactive.xml"
+    }
+]

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Phone Manager palette -->
+    <color name="pm_text_primary">#FFFFFFFF</color>
+    <color name="pm_text_secondary">#FFB0B0B0</color>
+    <color name="pm_text_disabled">#FF666666</color>
+    <color name="pm_accent">#FF4FC3F7</color>
+    <color name="pm_status_online">#FF4CAF50</color>
+    <color name="pm_status_stale">#FFFFC107</color>
+    <color name="pm_status_offline">#FFF44336</color>
+    <color name="pm_card_bg">#FF2A2A2A</color>
+    <color name="pm_card_border">#FF404040</color>
+    <color name="pm_tab_active">#FF4FC3F7</color>
+    <color name="pm_tab_inactive">#FF808080</color>
+    <color name="pm_emergency">#FFFF5722</color>
+    <color name="pm_root_bg">#FF1A1A1A</color>
+    <color name="pm_accent_dim">#FF1A4860</color>
+    <color name="pm_ios_blue">#FF007AFF</color>
+</resources>

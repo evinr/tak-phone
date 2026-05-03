@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/pm_root_bg"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:id="@+id/tab_strip"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:background="@color/pm_card_bg"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/tab_phones"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:tag="phones"
+            android:text="@string/pm_tab_phones"
+            android:textColor="@color/pm_tab_active"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tab_provisioning"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:tag="provisioning"
+            android:text="@string/pm_tab_provisioning"
+            android:textColor="@color/pm_tab_inactive"
+            android:textSize="16sp" />
+    </LinearLayout>
+
+    <FrameLayout
+        android:id="@+id/content_container"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <include
+            android:id="@+id/phones_list_view"
+            layout="@layout/pm_phones_list" />
+
+        <include
+            android:id="@+id/phone_detail_view"
+            layout="@layout/pm_phone_detail"
+            android:visibility="gone" />
+
+        <include
+            android:id="@+id/provisioning_view"
+            layout="@layout/pm_provisioning"
+            android:visibility="gone" />
+    </FrameLayout>
+</LinearLayout>

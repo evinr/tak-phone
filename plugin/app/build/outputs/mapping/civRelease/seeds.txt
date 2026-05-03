@@ -1,0 +1,507 @@
+com.spicycorp.phonemanage.plugin.R
+com.spicycorp.phonemanage.core.RfSurveyStore$RequestStatus
+com.spicycorp.phonemanage.core.RfSurveyStore$WifiEntry
+com.spicycorp.phonemanage.core.RfSurveyRequestBuilder
+com.spicycorp.phonemanage.plugin.R$string
+com.spicycorp.phonemanage.core.RfSurveyStore$BleEntry
+com.spicycorp.phonemanage.core.TakPhoneCotHandler
+com.spicycorp.phonemanage.core.TakPhoneRegistry$Lens
+com.spicycorp.phonemanage.core.ChatThreadStore
+com.spicycorp.phonemanage.core.TakPhoneRegistry$TakPhoneRecord
+com.spicycorp.phonemanage.core.GeoChatBuilder
+com.spicycorp.phonemanage.core.RfSurveyStore$CellEntry
+com.spicycorp.phonemanage.plugin.R$style
+com.spicycorp.phonemanage.core.TakServerStatus
+com.spicycorp.phonemanage.plugin.R$id
+com.spicycorp.phonemanage.core.CaptureAuditStore
+com.spicycorp.phonemanage.PhoneManageMapComponent
+com.spicycorp.phonemanage.core.RfSurveyStore
+com.spicycorp.phonemanage.core.RfSurveyCotHandler
+com.spicycorp.phonemanage.core.RfSurveyStore$RequestState
+com.spicycorp.phonemanage.plugin.R$layout
+com.spicycorp.phonemanage.core.AtakVideoLauncher
+com.spicycorp.phonemanage.core.ChatThreadStore$ChatMessage
+com.spicycorp.phonemanage.core.ChatThreadStore$ChatMessage$Direction
+com.spicycorp.phonemanage.core.TakPhoneRegistry
+com.spicycorp.phonemanage.core.CaptureRequestBuilder
+com.spicycorp.phonemanage.core.GeoChatCotHandler
+com.spicycorp.phonemanage.core.CaptureSessionStore
+com.spicycorp.phonemanage.core.TakServerStatus$Listener
+com.spicycorp.phonemanage.core.MockPhoneSpawner
+com.spicycorp.phonemanage.core.RfSurveyStore$RfSurveyRecord
+com.spicycorp.phonemanage.PhoneManagePlugin$1
+com.spicycorp.phonemanage.plugin.R$drawable
+com.spicycorp.phonemanage.PhoneManagePlugin
+com.spicycorp.phonemanage.plugin.R$color
+com.spicycorp.phonemanage.core.CaptureSessionStore$CaptureSession
+com.spicycorp.phonemanage.core.TakServerStatus$1
+com.spicycorp.phonemanage.core.CaptureAuditCotHandler
+com.spicycorp.phonemanage.core.CaptureAuditStore$AuditEntry
+com.spicycorp.phonemanage.ui.OperatorPaneDropDownReceiver
+com.spicycorp.phonemanage.plugin.BuildConfig
+com.spicycorp.phonemanage.core.TakPhoneRegistry$Lens: com.spicycorp.phonemanage.core.TakPhoneRegistry$Lens REAR
+com.spicycorp.phonemanage.plugin.R$string: int pm_compose_autoreply
+com.spicycorp.phonemanage.plugin.R$string: int pm_btn_request_audio
+com.spicycorp.phonemanage.plugin.R$id: int detail_status_dot
+com.spicycorp.phonemanage.plugin.R$string: int pm_tab_phones
+com.spicycorp.phonemanage.ui.OperatorPaneDropDownReceiver: java.lang.String TAG
+com.spicycorp.phonemanage.plugin.R$layout: int pm_phones_list
+com.spicycorp.phonemanage.core.RfSurveyStore$WifiEntry: java.lang.String ssid
+com.spicycorp.phonemanage.core.CaptureSessionStore$CaptureSession: com.spicycorp.phonemanage.core.TakPhoneRegistry$Lens lens
+com.spicycorp.phonemanage.plugin.R$id: int audit_meta
+com.spicycorp.phonemanage.core.RfSurveyStore$RfSurveyRecord: long surveyTimestampMs
+com.spicycorp.phonemanage.plugin.R$string: int pm_tailscale_saved_toast
+com.spicycorp.phonemanage.plugin.R$string: int pm_detail_mesh_value
+com.spicycorp.phonemanage.plugin.R$id: int detail_back
+com.spicycorp.phonemanage.core.ChatThreadStore$ChatMessage: boolean emergency
+com.spicycorp.phonemanage.core.RfSurveyStore$WifiEntry: java.lang.String capabilities
+com.spicycorp.phonemanage.core.ChatThreadStore$ChatMessage: long timestampMs
+com.spicycorp.phonemanage.core.TakPhoneRegistry$TakPhoneRecord: java.lang.Float azimuth
+com.spicycorp.phonemanage.plugin.R$id: int btn_install_os
+com.spicycorp.phonemanage.plugin.R$id: int compose_input
+com.spicycorp.phonemanage.plugin.R$color: int pm_root_bg
+com.spicycorp.phonemanage.plugin.R$string: int pm_server_label
+com.spicycorp.phonemanage.core.CaptureSessionStore: java.lang.String ACTION_CAPTURE_STATE_CHANGED
+com.spicycorp.phonemanage.plugin.R$id: int tab_strip
+com.spicycorp.phonemanage.plugin.R$id: int phones_list_container
+com.spicycorp.phonemanage.plugin.R$string: int pm_wipe_server_subtitle
+com.spicycorp.phonemanage.plugin.R$color: int pm_card_border
+com.spicycorp.phonemanage.plugin.R$drawable: int pm_bubble_incoming
+com.spicycorp.phonemanage.plugin.R$id: int btn_install_plugin
+com.spicycorp.phonemanage.plugin.R$drawable: int pm_lens_toggle_unselected
+com.spicycorp.phonemanage.plugin.R$string: int pm_detail_label_last_pli
+com.spicycorp.phonemanage.plugin.R$string: int pm_battery_template
+com.spicycorp.phonemanage.plugin.R$color: int pm_tab_active
+com.spicycorp.phonemanage.plugin.R$string: int pm_pin_dialog_title
+com.spicycorp.phonemanage.core.RfSurveyStore$RequestState: com.spicycorp.phonemanage.core.RfSurveyStore$RequestState[] $VALUES
+com.spicycorp.phonemanage.plugin.R$id: int detail_info_strip
+com.spicycorp.phonemanage.plugin.R$string: int pm_rf_audit_requesting_fmt
+com.spicycorp.phonemanage.plugin.R$string: int pm_install_plugin_subtitle
+com.spicycorp.phonemanage.core.GeoChatCotHandler: java.lang.String DETAIL_NAME
+com.spicycorp.phonemanage.core.RfSurveyStore$WifiEntry: boolean connected
+com.spicycorp.phonemanage.core.TakServerStatus: java.lang.String lastHost
+com.spicycorp.phonemanage.core.CaptureSessionStore$CaptureSession: java.lang.String kind
+com.spicycorp.phonemanage.plugin.R$id: int bubble
+com.spicycorp.phonemanage.core.TakPhoneRegistry$TakPhoneRecord: java.lang.String group
+com.spicycorp.phonemanage.plugin.R$id: int bubble_text
+com.spicycorp.phonemanage.core.TakServerStatus: boolean lastConnected
+com.spicycorp.phonemanage.core.CaptureAuditCotHandler: java.lang.String EXTRA_PHONE_UID
+com.spicycorp.phonemanage.plugin.R$id: int btn_request_audio
+com.spicycorp.phonemanage.plugin.R$string: int pm_btn_ping
+com.spicycorp.phonemanage.plugin.R$string: int pm_server_status_unavailable
+com.spicycorp.phonemanage.plugin.R$string: int pm_tailscale_stored
+com.spicycorp.phonemanage.plugin.R$drawable: int pm_status_dot
+com.spicycorp.phonemanage.core.CaptureAuditStore$AuditEntry: java.lang.String kind
+com.spicycorp.phonemanage.PhoneManageMapComponent: java.lang.String SHOW_OPERATOR_PANE
+com.spicycorp.phonemanage.plugin.R$id: int tab_provisioning
+com.spicycorp.phonemanage.core.RfSurveyStore$RequestStatus: com.spicycorp.phonemanage.core.RfSurveyStore$RequestState state
+com.spicycorp.phonemanage.core.RfSurveyStore$CellEntry: java.lang.String type
+com.spicycorp.phonemanage.plugin.R$id: int last_pli
+com.spicycorp.phonemanage.plugin.R$id: int detail_scroll
+com.spicycorp.phonemanage.plugin.R$id: int btn_request_video
+com.spicycorp.phonemanage.plugin.R$string: int pm_lens_front
+com.spicycorp.phonemanage.plugin.R$string: int pm_btn_save
+com.spicycorp.phonemanage.plugin.BuildConfig: int VERSION_CODE
+com.spicycorp.phonemanage.plugin.R$color: int pm_tab_inactive
+com.spicycorp.phonemanage.core.TakServerStatus$1: com.spicycorp.phonemanage.core.TakServerStatus this$0
+com.spicycorp.phonemanage.plugin.R$color: int pm_status_offline
+com.spicycorp.phonemanage.plugin.R$string: int pm_btn_send_message
+com.spicycorp.phonemanage.plugin.R$string: int pm_rf_audit_section_cells
+com.spicycorp.phonemanage.core.CaptureAuditStore: java.lang.String EXTRA_PHONE_UID
+com.spicycorp.phonemanage.plugin.R$string: int pm_server_disconnected
+com.spicycorp.phonemanage.core.RfSurveyStore$CellEntry: java.lang.String mcc
+com.spicycorp.phonemanage.plugin.R$id: int content_container
+com.spicycorp.phonemanage.core.CaptureSessionStore$CaptureSession: java.lang.String requestedByUid
+com.spicycorp.phonemanage.ui.OperatorPaneDropDownReceiver: android.view.View dropDownView
+com.spicycorp.phonemanage.plugin.R$color: int pm_accent_dim
+com.spicycorp.phonemanage.core.TakPhoneRegistry$TakPhoneRecord: long lastPliEpochMs
+com.spicycorp.phonemanage.plugin.R$string: int pm_phones_header
+com.spicycorp.phonemanage.plugin.R$string: int pm_btn_refresh
+com.spicycorp.phonemanage.plugin.R$string: int pm_chat_empty
+com.spicycorp.phonemanage.core.TakServerStatus: com.spicycorp.phonemanage.core.TakServerStatus INSTANCE
+com.spicycorp.phonemanage.plugin.R$id: int audit_list_container
+com.spicycorp.phonemanage.plugin.R$string: int pm_audit_empty
+com.spicycorp.phonemanage.plugin.R$string: int pm_chat_delivered_glyph
+com.spicycorp.phonemanage.plugin.R$string: int pm_compose_send
+com.spicycorp.phonemanage.core.ChatThreadStore: java.lang.String EXTRA_PHONE_UID
+com.spicycorp.phonemanage.plugin.R$id: int phones_count
+com.spicycorp.phonemanage.plugin.R$string: int pm_audit_state_done
+com.spicycorp.phonemanage.plugin.R$id: int btn_wipe_server
+com.spicycorp.phonemanage.plugin.R$string: int pm_detail_label_mesh
+com.spicycorp.phonemanage.plugin.R$id: int phones_empty_state
+com.spicycorp.phonemanage.plugin.R$string: int toolbar_label
+com.spicycorp.phonemanage.plugin.R$id: int server_actions_section
+com.spicycorp.phonemanage.core.CaptureAuditCotHandler: java.lang.String ACTION_LAUNCH_PLAYER
+com.spicycorp.phonemanage.core.ChatThreadStore: java.lang.String ACTION_CHAT_THREAD_CHANGED
+com.spicycorp.phonemanage.plugin.R$id: int btn_stop
+com.spicycorp.phonemanage.core.RfSurveyStore: java.lang.String ACTION_RFSURVEY_STATE_CHANGED
+com.spicycorp.phonemanage.core.CaptureAuditStore: com.spicycorp.phonemanage.core.CaptureAuditStore INSTANCE
+com.spicycorp.phonemanage.core.ChatThreadStore$ChatMessage$Direction: com.spicycorp.phonemanage.core.ChatThreadStore$ChatMessage$Direction INCOMING
+com.spicycorp.phonemanage.core.TakPhoneRegistry$Lens: com.spicycorp.phonemanage.core.TakPhoneRegistry$Lens[] $VALUES
+com.spicycorp.phonemanage.plugin.R$layout: int pm_phone_list_item
+com.spicycorp.phonemanage.core.RfSurveyStore$RequestStatus: java.lang.String errorMessage
+com.spicycorp.phonemanage.plugin.R$id: int server_status_subtitle
+com.spicycorp.phonemanage.core.TakServerStatus: java.lang.String lastLabel
+com.spicycorp.phonemanage.core.CaptureSessionStore$CaptureSession: long startedEpochMs
+com.spicycorp.phonemanage.core.TakPhoneRegistry$TakPhoneRecord: int captureBitmap
+com.spicycorp.phonemanage.ui.OperatorPaneDropDownReceiver: com.atakmap.android.maps.MapView mapView
+com.spicycorp.phonemanage.PhoneManagePlugin: android.content.Context pluginContext
+com.spicycorp.phonemanage.PhoneManagePlugin: com.spicycorp.phonemanage.PhoneManageMapComponent mapComponent
+com.spicycorp.phonemanage.plugin.R$string: int pm_pli_template
+com.spicycorp.phonemanage.core.MockPhoneSpawner: java.lang.String TAG
+com.spicycorp.phonemanage.core.TakServerStatus: java.util.List listeners
+com.spicycorp.phonemanage.core.RfSurveyStore$CellEntry: java.lang.String mnc
+com.spicycorp.phonemanage.core.RfSurveyStore: java.lang.String EXTRA_PHONE_UID
+com.spicycorp.phonemanage.core.RfSurveyCotHandler: java.lang.String DETAIL_NAME
+com.spicycorp.phonemanage.core.RfSurveyStore$BleEntry: java.lang.String name
+com.spicycorp.phonemanage.plugin.R$id: int callsign
+com.spicycorp.phonemanage.core.RfSurveyStore$WifiEntry: java.lang.Integer rssi
+com.spicycorp.phonemanage.core.RfSurveyStore$CellEntry: java.lang.String tac
+com.spicycorp.phonemanage.core.RfSurveyStore$RfSurveyRecord: java.util.List wifi
+com.spicycorp.phonemanage.plugin.R$drawable: int pm_bubble_outgoing
+com.spicycorp.phonemanage.plugin.R$drawable: int pm_lens_toggle_selected
+com.spicycorp.phonemanage.core.CaptureAuditCotHandler: java.lang.String DETAIL_NAME
+com.spicycorp.phonemanage.PhoneManagePlugin: gov.tak.api.ui.ToolbarItem toolbarItem
+com.spicycorp.phonemanage.plugin.R$string: int pm_not_implemented
+com.spicycorp.phonemanage.plugin.R$string: int pm_audit_state_live
+com.spicycorp.phonemanage.plugin.R$color: int pm_ios_blue
+com.spicycorp.phonemanage.core.CaptureSessionStore$CaptureSession: java.lang.String sessionId
+com.spicycorp.phonemanage.plugin.R$string: int pm_rf_audit_requesting_with_stale_fmt
+com.spicycorp.phonemanage.plugin.R$string: int pm_tailscale_hint
+com.spicycorp.phonemanage.plugin.R$drawable: int pm_button_outline_danger
+com.spicycorp.phonemanage.core.TakPhoneRegistry$TakPhoneRecord: double lat
+com.spicycorp.phonemanage.plugin.R$color: int pm_status_online
+com.spicycorp.phonemanage.core.CaptureSessionStore: java.lang.String EXTRA_PHONE_UID
+com.spicycorp.phonemanage.plugin.R$string: int pm_detail_stream_ip
+com.spicycorp.phonemanage.plugin.R$id: int audit_kind_time
+com.spicycorp.phonemanage.plugin.R$string: int pm_rf_audit_complete_fmt
+com.spicycorp.phonemanage.core.RfSurveyStore$RequestStatus: java.lang.String phoneUid
+com.spicycorp.phonemanage.PhoneManagePlugin$1: com.spicycorp.phonemanage.PhoneManagePlugin this$0
+com.spicycorp.phonemanage.PhoneManageMapComponent: java.lang.String SHOW_PHONE_DETAIL
+com.spicycorp.phonemanage.plugin.R$id: int capability_badges
+com.spicycorp.phonemanage.plugin.R$id: int bubble_left_spacer
+com.spicycorp.phonemanage.plugin.R$string: int pm_wrong_pin
+com.spicycorp.phonemanage.ui.OperatorPaneDropDownReceiver: android.content.Context pluginContext
+com.spicycorp.phonemanage.plugin.R$string: int pm_time_hours
+com.spicycorp.phonemanage.plugin.R$string: int pm_detail_label_group_role
+com.spicycorp.phonemanage.core.RfSurveyStore$WifiEntry: java.lang.Integer freq
+com.spicycorp.phonemanage.plugin.R$id: int chat_empty_state
+com.spicycorp.phonemanage.core.RfSurveyStore$CellEntry: java.lang.Integer rsrq
+com.spicycorp.phonemanage.PhoneManagePlugin: gov.tak.api.plugin.IServiceController serviceController
+com.spicycorp.phonemanage.plugin.R$string: int pm_btn_install_plugin
+com.spicycorp.phonemanage.core.RfSurveyStore$CellEntry: java.lang.String ci
+com.spicycorp.phonemanage.core.TakPhoneRegistry: com.spicycorp.phonemanage.core.TakPhoneRegistry INSTANCE
+com.spicycorp.phonemanage.core.ChatThreadStore: com.spicycorp.phonemanage.core.ChatThreadStore INSTANCE
+com.spicycorp.phonemanage.plugin.R$string: int pm_rf_audit_requesting_hint
+com.spicycorp.phonemanage.plugin.R$string: int pm_tailscale_header
+com.spicycorp.phonemanage.plugin.R$id: int server_status_card
+com.spicycorp.phonemanage.plugin.R$id: int bubble_meta
+com.spicycorp.phonemanage.core.RfSurveyStore$BleEntry: java.lang.String serviceUuids
+com.spicycorp.phonemanage.plugin.BuildConfig: java.lang.String BUILD_TYPE
+com.spicycorp.phonemanage.plugin.R$string: int pm_lens_label
+com.spicycorp.phonemanage.plugin.R$layout: int pm_phone_detail
+com.spicycorp.phonemanage.core.TakPhoneRegistry$TakPhoneRecord: com.spicycorp.phonemanage.core.TakPhoneRegistry$Lens selectedLens
+com.spicycorp.phonemanage.plugin.R$layout: int pm_provisioning
+com.spicycorp.phonemanage.plugin.R$string: int pm_rf_audit_new_fmt
+com.spicycorp.phonemanage.core.TakPhoneCotHandler: java.lang.String DETAIL_NAME
+com.spicycorp.phonemanage.plugin.R$string: int pm_rf_audit_timeout_hint
+com.spicycorp.phonemanage.plugin.R$string: int pm_capability_video
+com.spicycorp.phonemanage.core.RfSurveyStore$RfSurveyRecord: long receivedEpochMs
+com.spicycorp.phonemanage.plugin.R$string: int pm_chat_header
+com.spicycorp.phonemanage.plugin.R$id: int bubble_right_spacer
+com.spicycorp.phonemanage.plugin.R$string: int pm_detail_capabilities_label
+com.spicycorp.phonemanage.plugin.R$string: int pm_compose_hint
+com.spicycorp.phonemanage.plugin.R$string: int pm_phones_empty
+com.spicycorp.phonemanage.PhoneManageMapComponent: com.spicycorp.phonemanage.ui.OperatorPaneDropDownReceiver dropDown
+com.spicycorp.phonemanage.plugin.R$id: int phone_detail_view
+com.spicycorp.phonemanage.plugin.R$string: int pm_rf_audit_timeout
+com.spicycorp.phonemanage.plugin.R$string: int pm_detail_label_battery
+com.spicycorp.phonemanage.plugin.R$string: int versionName
+com.spicycorp.phonemanage.core.TakPhoneRegistry$TakPhoneRecord: java.lang.String callsign
+com.spicycorp.phonemanage.core.TakPhoneRegistry: java.lang.String ACTION_REGISTRY_CHANGED
+com.spicycorp.phonemanage.plugin.R$style: int AppTheme
+com.spicycorp.phonemanage.core.CaptureAuditStore: java.lang.String ACTION_AUDIT_CHANGED
+com.spicycorp.phonemanage.plugin.R$layout: int pm_audit_entry
+com.spicycorp.phonemanage.core.CaptureAuditStore$AuditEntry: java.lang.String sessionId
+com.spicycorp.phonemanage.plugin.R$string: int pm_server_connected_fmt
+com.spicycorp.phonemanage.core.RfSurveyStore$RfSurveyRecord: java.util.List ble
+com.spicycorp.phonemanage.plugin.R$string: int pm_server_connected_no_port_fmt
+com.spicycorp.phonemanage.core.TakPhoneRegistry$TakPhoneRecord: int battery
+com.spicycorp.phonemanage.plugin.R$string: int pm_btn_stop
+com.spicycorp.phonemanage.core.CaptureAuditCotHandler: java.lang.String ACTION_CLOSE_PLAYER
+com.spicycorp.phonemanage.core.TakPhoneRegistry$TakPhoneRecord: java.lang.Integer rtspPort
+com.spicycorp.phonemanage.core.CaptureAuditStore$AuditEntry: java.lang.String phoneUid
+com.spicycorp.phonemanage.plugin.R$string: int pm_detail_back_glyph
+com.spicycorp.phonemanage.plugin.R$string: int pm_detail_actions_header
+com.spicycorp.phonemanage.plugin.R$string: int pm_install_os_subtitle
+com.spicycorp.phonemanage.core.TakPhoneRegistry$TakPhoneRecord: double lon
+com.spicycorp.phonemanage.core.RfSurveyStore$RfSurveyRecord: java.lang.String phoneUid
+com.spicycorp.phonemanage.core.TakPhoneRegistry$TakPhoneRecord: java.lang.String positionSrc
+com.spicycorp.phonemanage.core.RfSurveyStore$RequestStatus: long requestedAtEpochMs
+com.spicycorp.phonemanage.plugin.R$style: int ATAKPluginTheme
+com.spicycorp.phonemanage.core.CaptureAuditStore$AuditEntry: java.lang.String rtspUrl
+com.spicycorp.phonemanage.plugin.R$id: int status_dot
+com.spicycorp.phonemanage.plugin.R$string: int pm_btn_close
+com.spicycorp.phonemanage.core.TakPhoneRegistry$TakPhoneRecord: java.lang.String meshState
+com.spicycorp.phonemanage.plugin.R$id: int provisioning_view
+com.spicycorp.phonemanage.plugin.R$string: int pm_lens_rear
+com.spicycorp.phonemanage.core.RfSurveyStore$CellEntry: java.lang.Integer rsrp
+com.spicycorp.phonemanage.core.CaptureSessionStore$CaptureSession: java.lang.String phoneUid
+com.spicycorp.phonemanage.plugin.R$string: int pm_rf_audit_received_fmt
+com.spicycorp.phonemanage.core.RfSurveyStore$RfSurveyRecord: int topN
+com.spicycorp.phonemanage.core.RfSurveyStore$RfSurveyRecord: java.util.List cells
+com.spicycorp.phonemanage.plugin.R$id: int server_status_text
+com.spicycorp.phonemanage.plugin.R$drawable: int pm_badge_active
+com.spicycorp.phonemanage.core.TakPhoneRegistry$TakPhoneRecord: java.lang.String rtspHost
+com.spicycorp.phonemanage.core.ChatThreadStore$ChatMessage: com.spicycorp.phonemanage.core.ChatThreadStore$ChatMessage$Direction direction
+com.spicycorp.phonemanage.plugin.R$drawable: int ic_launcher
+com.spicycorp.phonemanage.core.TakPhoneRegistry$TakPhoneRecord: java.lang.String uid
+com.spicycorp.phonemanage.core.CaptureAuditCotHandler: java.lang.String EXTRA_RTSP_URL
+com.spicycorp.phonemanage.plugin.R$string: int pm_oss_not_implemented
+com.spicycorp.phonemanage.core.RfSurveyStore$RequestState: com.spicycorp.phonemanage.core.RfSurveyStore$RequestState ERROR
+com.spicycorp.phonemanage.core.RfSurveyStore$BleEntry: java.lang.String addr
+com.spicycorp.phonemanage.plugin.R$id: int group_role
+com.spicycorp.phonemanage.plugin.R$string: int pm_pin_dialog_hint
+com.spicycorp.phonemanage.plugin.R$color: int pm_text_disabled
+com.spicycorp.phonemanage.core.TakServerStatus: java.lang.String TAG
+com.spicycorp.phonemanage.plugin.R$string: int pm_phones_count_template
+com.spicycorp.phonemanage.plugin.R$string: int pm_btn_cancel
+com.spicycorp.phonemanage.core.TakServerStatus: int lastPort
+com.spicycorp.phonemanage.plugin.R$id: int detail_callsign
+com.spicycorp.phonemanage.plugin.R$id: int phones_list_view
+com.spicycorp.phonemanage.plugin.R$drawable: int pm_card_outline
+com.spicycorp.phonemanage.plugin.R$string: int pm_server_actions_header
+com.spicycorp.phonemanage.plugin.R$string: int pm_rf_audit_section_ble
+com.spicycorp.phonemanage.plugin.R$string: int pm_capability_audio
+com.spicycorp.phonemanage.plugin.R$id: int tailscale_card
+com.spicycorp.phonemanage.plugin.R$color: int pm_card_bg
+com.spicycorp.phonemanage.plugin.R$color: int pm_status_stale
+com.spicycorp.phonemanage.plugin.R$id: int ts_token_save
+com.spicycorp.phonemanage.plugin.BuildConfig: java.lang.String FLAVOR
+com.spicycorp.phonemanage.core.ChatThreadStore$ChatMessage: boolean delivered
+com.spicycorp.phonemanage.plugin.BuildConfig: boolean DEBUG
+com.spicycorp.phonemanage.core.RfSurveyStore$CellEntry: java.lang.String arfcn
+com.spicycorp.phonemanage.plugin.R$string: int pm_btn_install_os
+com.spicycorp.phonemanage.plugin.R$id: int tab_phones
+com.spicycorp.phonemanage.core.CaptureAuditStore$AuditEntry: long endedEpochMs
+com.spicycorp.phonemanage.plugin.R$id: int audit_state
+com.spicycorp.phonemanage.plugin.R$string: int pm_rf_audit_section_wifi
+com.spicycorp.phonemanage.plugin.R$color: int pm_text_primary
+com.spicycorp.phonemanage.PhoneManageMapComponent: java.lang.String EXTRA_PHONE_UID
+com.spicycorp.phonemanage.plugin.R$color: int pm_text_secondary
+com.spicycorp.phonemanage.core.TakServerStatus: android.os.Handler mainHandler
+com.spicycorp.phonemanage.core.RfSurveyStore$RequestStatus: java.lang.String reqId
+com.spicycorp.phonemanage.plugin.R$id: int compose_row
+com.spicycorp.phonemanage.core.TakServerStatus: java.lang.Runnable pollRunnable
+com.spicycorp.phonemanage.plugin.R$id: int server_status_dot
+com.spicycorp.phonemanage.plugin.R$color: int pm_accent
+com.spicycorp.phonemanage.plugin.R$string: int pm_time_minutes
+com.spicycorp.phonemanage.core.CaptureAuditStore$AuditEntry: long startedEpochMs
+com.spicycorp.phonemanage.core.RfSurveyStore$WifiEntry: java.lang.String bssid
+com.spicycorp.phonemanage.core.CaptureAuditStore$AuditEntry: java.lang.String requestedByUid
+com.spicycorp.phonemanage.plugin.R$string: int pm_chat_emergency_label
+com.spicycorp.phonemanage.plugin.R$id: int ts_token_input
+com.spicycorp.phonemanage.core.CaptureAuditCotHandler: java.lang.String EXTRA_SESSION_ID
+com.spicycorp.phonemanage.core.CaptureSessionStore$CaptureSession: java.lang.String rtspUrl
+com.spicycorp.phonemanage.plugin.R$string: int pm_btn_rf_audit
+com.spicycorp.phonemanage.plugin.R$string: int pm_compose_emergency
+com.spicycorp.phonemanage.plugin.R$string: int pm_btn_wipe_server
+com.spicycorp.phonemanage.plugin.R$id: int ts_token_status
+com.spicycorp.phonemanage.plugin.R$string: int pm_tailscale_empty_toast
+com.spicycorp.phonemanage.plugin.R$id: int audit_kind_dot
+com.spicycorp.phonemanage.core.CaptureSessionStore: com.spicycorp.phonemanage.core.CaptureSessionStore INSTANCE
+com.spicycorp.phonemanage.plugin.BuildConfig: java.lang.String ATAK_PACKAGE_NAME
+com.spicycorp.phonemanage.core.RfSurveyStore$CellEntry: java.lang.String pci
+com.spicycorp.phonemanage.core.AtakVideoLauncher: java.lang.String TAG
+com.spicycorp.phonemanage.core.RfSurveyStore$RequestState: com.spicycorp.phonemanage.core.RfSurveyStore$RequestState IDLE
+com.spicycorp.phonemanage.core.RfSurveyStore: java.lang.String ACTION_RFSURVEY_CHANGED
+com.spicycorp.phonemanage.plugin.R$string: int pm_audit_header
+com.spicycorp.phonemanage.plugin.R$id: int battery
+com.spicycorp.phonemanage.core.ChatThreadStore$ChatMessage$Direction: com.spicycorp.phonemanage.core.ChatThreadStore$ChatMessage$Direction[] $VALUES
+com.spicycorp.phonemanage.core.TakPhoneRegistry$TakPhoneRecord: java.lang.String role
+com.spicycorp.phonemanage.core.RfSurveyStore$CellEntry: boolean registered
+com.spicycorp.phonemanage.plugin.R$string: int pm_rf_audit_idle
+com.spicycorp.phonemanage.plugin.R$string: int pm_btn_ok
+com.spicycorp.phonemanage.core.ChatThreadStore$ChatMessage: java.lang.String text
+com.spicycorp.phonemanage.plugin.R$string: int pm_btn_request_video
+com.spicycorp.phonemanage.plugin.BuildConfig: java.lang.String APPLICATION_ID
+com.spicycorp.phonemanage.plugin.R$drawable: int pm_button_outline
+com.spicycorp.phonemanage.core.TakServerStatus: boolean apiAvailable
+com.spicycorp.phonemanage.plugin.R$id: int compose_send
+com.spicycorp.phonemanage.core.ChatThreadStore$ChatMessage$Direction: com.spicycorp.phonemanage.core.ChatThreadStore$ChatMessage$Direction OUTGOING
+com.spicycorp.phonemanage.core.RfSurveyStore$RequestState: com.spicycorp.phonemanage.core.RfSurveyStore$RequestState COMPLETE
+com.spicycorp.phonemanage.plugin.R$string: int pm_btn_wipe_dialog_confirm
+com.spicycorp.phonemanage.plugin.R$string: int app_name
+com.spicycorp.phonemanage.core.RfSurveyStore$RequestState: com.spicycorp.phonemanage.core.RfSurveyStore$RequestState REQUESTING
+com.spicycorp.phonemanage.plugin.R$string: int pm_provisioning_header
+com.spicycorp.phonemanage.plugin.R$id: int lens_btn_front
+com.spicycorp.phonemanage.plugin.R$string: int pm_detail_stream_unavailable
+com.spicycorp.phonemanage.plugin.R$id: int lens_toggle_row
+com.spicycorp.phonemanage.plugin.R$drawable: int pm_tab_active_underline
+com.spicycorp.phonemanage.plugin.R$id: int compose_emergency
+com.spicycorp.phonemanage.plugin.R$id: int compose_autoreply
+com.spicycorp.phonemanage.plugin.R$id: int btn_rf_audit
+com.spicycorp.phonemanage.plugin.R$id: int chat_thread_container
+com.spicycorp.phonemanage.plugin.R$string: int pm_provisioning_tools_header
+com.spicycorp.phonemanage.plugin.R$string: int pm_time_seconds
+com.spicycorp.phonemanage.plugin.R$string: int pm_rf_audit_title
+com.spicycorp.phonemanage.plugin.R$drawable: int pm_badge_inactive
+com.spicycorp.phonemanage.plugin.R$layout: int operator_pane
+com.spicycorp.phonemanage.plugin.R$color: int pm_emergency
+com.spicycorp.phonemanage.plugin.R$id: int btn_ping
+com.spicycorp.phonemanage.plugin.R$string: int pm_tailscale_not_set
+com.spicycorp.phonemanage.PhoneManagePlugin: gov.tak.api.ui.IHostUIService uiService
+com.spicycorp.phonemanage.core.RfSurveyStore: com.spicycorp.phonemanage.core.RfSurveyStore INSTANCE
+com.spicycorp.phonemanage.core.TakServerStatus: long POLL_INTERVAL_MS
+com.spicycorp.phonemanage.plugin.R$string: int pm_detail_back
+com.spicycorp.phonemanage.plugin.R$string: int pm_rf_audit_error_fmt
+com.spicycorp.phonemanage.plugin.R$string: int pm_tab_provisioning
+com.spicycorp.phonemanage.plugin.R$string: int plugin_description
+com.spicycorp.phonemanage.PhoneManageMapComponent: java.lang.String TAG
+com.spicycorp.phonemanage.plugin.BuildConfig: java.lang.String VERSION_NAME
+com.spicycorp.phonemanage.plugin.R$string: int pm_no_stream_ip_fmt
+com.spicycorp.phonemanage.plugin.R$id: int audit_empty_state
+com.spicycorp.phonemanage.core.RfSurveyStore$BleEntry: java.lang.Integer rssi
+com.spicycorp.phonemanage.core.TakPhoneRegistry$Lens: com.spicycorp.phonemanage.core.TakPhoneRegistry$Lens FRONT
+com.spicycorp.phonemanage.plugin.R$string: int pm_detail_label_position
+com.spicycorp.phonemanage.plugin.R$layout: int pm_chat_bubble
+com.spicycorp.phonemanage.core.RfSurveyStore$BleEntry: java.lang.Integer txPower
+com.spicycorp.phonemanage.core.CaptureAuditCotHandler: java.lang.String EXTRA_KIND
+com.spicycorp.phonemanage.core.RfSurveyStore$RequestState: com.spicycorp.phonemanage.core.RfSurveyStore$RequestState TIMEOUT
+com.spicycorp.phonemanage.plugin.R$string: int pm_rf_audit_no_data
+com.spicycorp.phonemanage.plugin.R$id: int lens_btn_rear
+com.spicycorp.phonemanage.core.CaptureSessionStore$CaptureSession: CaptureSessionStore$CaptureSession(java.lang.String,java.lang.String,java.lang.String,java.lang.String,com.spicycorp.phonemanage.core.TakPhoneRegistry$Lens,long,java.lang.String)
+com.spicycorp.phonemanage.core.TakServerStatus: boolean objEquals(java.lang.Object,java.lang.Object)
+com.spicycorp.phonemanage.ui.OperatorPaneDropDownReceiver: void bindPhonesList()
+com.spicycorp.phonemanage.ui.OperatorPaneDropDownReceiver: void lambda$bindTailscaleStatus$2(android.view.View)
+com.spicycorp.phonemanage.core.TakServerStatus: void notifyListeners()
+com.spicycorp.phonemanage.core.CaptureAuditStore: com.spicycorp.phonemanage.core.CaptureAuditStore getInstance()
+com.spicycorp.phonemanage.core.CaptureAuditStore: void append(com.spicycorp.phonemanage.core.CaptureAuditStore$AuditEntry)
+com.spicycorp.phonemanage.core.TakServerStatus: void unregisterListener(com.spicycorp.phonemanage.core.TakServerStatus$Listener)
+com.spicycorp.phonemanage.ui.OperatorPaneDropDownReceiver: void lambda$wireServerActions$3(android.view.View)
+com.spicycorp.phonemanage.core.ChatThreadStore$ChatMessage$Direction: com.spicycorp.phonemanage.core.ChatThreadStore$ChatMessage$Direction[] $values()
+com.spicycorp.phonemanage.core.TakServerStatus$1: void run()
+com.spicycorp.phonemanage.core.RfSurveyStore$BleEntry: RfSurveyStore$BleEntry()
+com.spicycorp.phonemanage.core.ChatThreadStore: com.spicycorp.phonemanage.core.ChatThreadStore getInstance()
+com.spicycorp.phonemanage.core.RfSurveyRequestBuilder: RfSurveyRequestBuilder()
+com.spicycorp.phonemanage.core.CaptureAuditStore: void close(java.lang.String,java.lang.String,long)
+com.spicycorp.phonemanage.core.RfSurveyCotHandler: boolean toCotDetail(com.atakmap.android.maps.MapItem,com.atakmap.coremap.cot.event.CotEvent,com.atakmap.coremap.cot.event.CotDetail)
+com.spicycorp.phonemanage.PhoneManagePlugin: void onStop()
+com.spicycorp.phonemanage.core.TakServerStatus: boolean isConnected()
+com.spicycorp.phonemanage.core.TakPhoneRegistry: TakPhoneRegistry()
+com.spicycorp.phonemanage.ui.OperatorPaneDropDownReceiver: void bindProvisioning()
+com.spicycorp.phonemanage.core.TakServerStatus: int getServerPort()
+com.spicycorp.phonemanage.core.TakServerStatus$1: TakServerStatus$1(com.spicycorp.phonemanage.core.TakServerStatus)
+com.spicycorp.phonemanage.core.CaptureRequestBuilder: CaptureRequestBuilder()
+com.spicycorp.phonemanage.core.RfSurveyStore$RequestState: com.spicycorp.phonemanage.core.RfSurveyStore$RequestState valueOf(java.lang.String)
+com.spicycorp.phonemanage.core.TakPhoneRegistry$Lens: com.spicycorp.phonemanage.core.TakPhoneRegistry$Lens valueOf(java.lang.String)
+com.spicycorp.phonemanage.core.CaptureAuditStore$AuditEntry: CaptureAuditStore$AuditEntry(java.lang.String,java.lang.String,java.lang.String,java.lang.String,long,long,java.lang.String)
+com.spicycorp.phonemanage.core.CaptureAuditCotHandler: CaptureAuditCotHandler()
+com.spicycorp.phonemanage.core.CaptureAuditStore: CaptureAuditStore()
+com.spicycorp.phonemanage.plugin.R$string: R$string()
+com.spicycorp.phonemanage.core.RfSurveyStore: void markComplete(java.lang.String)
+com.spicycorp.phonemanage.core.RfSurveyStore$RequestStatus: RfSurveyStore$RequestStatus()
+com.spicycorp.phonemanage.core.RfSurveyRequestBuilder: com.atakmap.coremap.cot.event.CotEvent buildRfSurveyRequest(java.lang.String,java.lang.String,java.lang.String,java.lang.String,int,java.lang.String)
+com.spicycorp.phonemanage.core.ChatThreadStore$ChatMessage$Direction: com.spicycorp.phonemanage.core.ChatThreadStore$ChatMessage$Direction valueOf(java.lang.String)
+com.spicycorp.phonemanage.core.CaptureAuditStore: void clearAll()
+com.spicycorp.phonemanage.PhoneManagePlugin: PhoneManagePlugin(gov.tak.api.plugin.IServiceController)
+com.spicycorp.phonemanage.core.TakServerStatus: java.lang.String getServerLabel()
+com.spicycorp.phonemanage.core.TakServerStatus$Listener: void onStatusChanged()
+com.spicycorp.phonemanage.ui.OperatorPaneDropDownReceiver: void lambda$wireTabs$1(android.view.View)
+com.spicycorp.phonemanage.core.CaptureAuditStore: java.util.List listFor(java.lang.String)
+com.spicycorp.phonemanage.ui.OperatorPaneDropDownReceiver: void onDropDownSizeChanged(double,double)
+com.spicycorp.phonemanage.core.GeoChatCotHandler: com.atakmap.comms.CommsMapComponent$ImportResult toItemMetadata(com.atakmap.android.maps.MapItem,com.atakmap.coremap.cot.event.CotEvent,com.atakmap.coremap.cot.event.CotDetail)
+com.spicycorp.phonemanage.core.TakPhoneRegistry: com.spicycorp.phonemanage.core.TakPhoneRegistry getInstance()
+com.spicycorp.phonemanage.core.ChatThreadStore: java.util.List threadFor(java.lang.String)
+com.spicycorp.phonemanage.PhoneManagePlugin$1: void onClick(gov.tak.api.ui.ToolbarItem)
+com.spicycorp.phonemanage.core.ChatThreadStore$ChatMessage: ChatThreadStore$ChatMessage(com.spicycorp.phonemanage.core.ChatThreadStore$ChatMessage$Direction,java.lang.String,long,boolean,boolean)
+com.spicycorp.phonemanage.core.RfSurveyStore$WifiEntry: RfSurveyStore$WifiEntry()
+com.spicycorp.phonemanage.core.GeoChatCotHandler: GeoChatCotHandler()
+com.spicycorp.phonemanage.PhoneManageMapComponent: void onDestroyImpl(android.content.Context,com.atakmap.android.maps.MapView)
+com.spicycorp.phonemanage.core.MockPhoneSpawner: void clear(android.content.Context,com.atakmap.android.maps.MapView)
+com.spicycorp.phonemanage.core.RfSurveyStore: void markTimeout(java.lang.String)
+com.spicycorp.phonemanage.core.CaptureSessionStore: void clearAll()
+com.spicycorp.phonemanage.core.AtakVideoLauncher: AtakVideoLauncher()
+com.spicycorp.phonemanage.core.ChatThreadStore: void clearAll()
+com.spicycorp.phonemanage.core.RfSurveyStore: com.spicycorp.phonemanage.core.RfSurveyStore$RequestStatus getRequestStatus(java.lang.String)
+com.spicycorp.phonemanage.core.AtakVideoLauncher: void close(java.lang.String)
+com.spicycorp.phonemanage.core.CaptureSessionStore: com.spicycorp.phonemanage.core.CaptureSessionStore$CaptureSession getActive(java.lang.String)
+com.spicycorp.phonemanage.core.RfSurveyStore$RfSurveyRecord: RfSurveyStore$RfSurveyRecord()
+com.spicycorp.phonemanage.core.GeoChatCotHandler: boolean toCotDetail(com.atakmap.android.maps.MapItem,com.atakmap.coremap.cot.event.CotEvent,com.atakmap.coremap.cot.event.CotDetail)
+com.spicycorp.phonemanage.ui.OperatorPaneDropDownReceiver: void lambda$wireProvisioningTools$5(android.view.View)
+com.spicycorp.phonemanage.ui.OperatorPaneDropDownReceiver: void wireServerActions()
+com.spicycorp.phonemanage.core.ChatThreadStore$ChatMessage$Direction: ChatThreadStore$ChatMessage$Direction(java.lang.String,int)
+com.spicycorp.phonemanage.core.CaptureAuditCotHandler: boolean toCotDetail(com.atakmap.android.maps.MapItem,com.atakmap.coremap.cot.event.CotEvent,com.atakmap.coremap.cot.event.CotDetail)
+com.spicycorp.phonemanage.core.MockPhoneSpawner: MockPhoneSpawner()
+com.spicycorp.phonemanage.core.AtakVideoLauncher: void launch(android.content.Context,java.lang.String,java.lang.String,java.lang.String,java.lang.String)
+com.spicycorp.phonemanage.core.TakServerStatus: TakServerStatus()
+com.spicycorp.phonemanage.core.RfSurveyStore: com.spicycorp.phonemanage.core.RfSurveyStore$RfSurveyRecord get(java.lang.String)
+com.spicycorp.phonemanage.core.MockPhoneSpawner: void scheduleMockReply(android.content.Context,com.atakmap.android.maps.MapView,com.spicycorp.phonemanage.core.TakPhoneRegistry$TakPhoneRecord,java.lang.String,java.lang.String,java.lang.String,boolean)
+com.spicycorp.phonemanage.ui.OperatorPaneDropDownReceiver: void onDropDownVisible(boolean)
+com.spicycorp.phonemanage.core.RfSurveyStore: RfSurveyStore()
+com.spicycorp.phonemanage.core.TakPhoneRegistry$Lens: com.spicycorp.phonemanage.core.TakPhoneRegistry$Lens[] $values()
+com.spicycorp.phonemanage.core.RfSurveyStore: void update(java.lang.String,com.spicycorp.phonemanage.core.RfSurveyStore$RfSurveyRecord)
+com.spicycorp.phonemanage.plugin.R$id: R$id()
+com.spicycorp.phonemanage.core.RfSurveyCotHandler: RfSurveyCotHandler()
+com.spicycorp.phonemanage.ui.OperatorPaneDropDownReceiver: void onReceive(android.content.Context,android.content.Intent)
+com.spicycorp.phonemanage.core.RfSurveyStore: void markError(java.lang.String,java.lang.String)
+com.spicycorp.phonemanage.core.TakServerStatus: com.spicycorp.phonemanage.core.TakServerStatus getInstance()
+com.spicycorp.phonemanage.core.TakPhoneCotHandler: com.atakmap.comms.CommsMapComponent$ImportResult toItemMetadata(com.atakmap.android.maps.MapItem,com.atakmap.coremap.cot.event.CotEvent,com.atakmap.coremap.cot.event.CotDetail)
+com.spicycorp.phonemanage.core.RfSurveyCotHandler: com.atakmap.comms.CommsMapComponent$ImportResult toItemMetadata(com.atakmap.android.maps.MapItem,com.atakmap.coremap.cot.event.CotEvent,com.atakmap.coremap.cot.event.CotDetail)
+com.spicycorp.phonemanage.core.TakPhoneRegistry$Lens: com.spicycorp.phonemanage.core.TakPhoneRegistry$Lens[] values()
+com.spicycorp.phonemanage.ui.OperatorPaneDropDownReceiver: void disposeImpl()
+com.spicycorp.phonemanage.ui.OperatorPaneDropDownReceiver: void wireTabs()
+com.spicycorp.phonemanage.ui.OperatorPaneDropDownReceiver: void wireProvisioningForm()
+com.spicycorp.phonemanage.core.TakPhoneRegistry$TakPhoneRecord: TakPhoneRegistry$TakPhoneRecord(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,int,int,java.lang.String,long,double,double)
+com.spicycorp.phonemanage.core.RfSurveyStore$RequestState: com.spicycorp.phonemanage.core.RfSurveyStore$RequestState[] $values()
+com.spicycorp.phonemanage.ui.OperatorPaneDropDownReceiver: void bindTailscaleStatus()
+com.spicycorp.phonemanage.plugin.R$color: R$color()
+com.spicycorp.phonemanage.core.RfSurveyStore: void clear(java.lang.String)
+com.spicycorp.phonemanage.ui.OperatorPaneDropDownReceiver: void onDropDownClose()
+com.spicycorp.phonemanage.PhoneManageMapComponent: PhoneManageMapComponent()
+com.spicycorp.phonemanage.core.TakServerStatus: void registerListener(com.spicycorp.phonemanage.core.TakServerStatus$Listener)
+com.spicycorp.phonemanage.core.ChatThreadStore: ChatThreadStore()
+com.spicycorp.phonemanage.core.TakServerStatus: java.lang.String getServerHost()
+com.spicycorp.phonemanage.core.RfSurveyStore$CellEntry: RfSurveyStore$CellEntry()
+com.spicycorp.phonemanage.PhoneManagePlugin$1: PhoneManagePlugin$1(com.spicycorp.phonemanage.PhoneManagePlugin)
+com.spicycorp.phonemanage.ui.OperatorPaneDropDownReceiver: OperatorPaneDropDownReceiver(com.atakmap.android.maps.MapView,android.content.Context)
+com.spicycorp.phonemanage.core.TakPhoneRegistry: void remove(java.lang.String)
+com.spicycorp.phonemanage.plugin.BuildConfig: BuildConfig()
+com.spicycorp.phonemanage.ui.OperatorPaneDropDownReceiver: void lambda$wireTabs$0(android.view.View)
+com.spicycorp.phonemanage.plugin.R$layout: R$layout()
+com.spicycorp.phonemanage.core.GeoChatBuilder: GeoChatBuilder()
+com.spicycorp.phonemanage.ui.OperatorPaneDropDownReceiver: void onDropDownSelectionRemoved()
+com.spicycorp.phonemanage.ui.OperatorPaneDropDownReceiver: void wireProvisioningTools()
+com.spicycorp.phonemanage.core.TakServerStatus: void refresh()
+com.spicycorp.phonemanage.core.CaptureSessionStore: com.spicycorp.phonemanage.core.CaptureSessionStore getInstance()
+com.spicycorp.phonemanage.ui.OperatorPaneDropDownReceiver: void lambda$wireProvisioningTools$4(android.view.View)
+com.spicycorp.phonemanage.core.TakPhoneRegistry: void update(com.spicycorp.phonemanage.core.TakPhoneRegistry$TakPhoneRecord)
+com.spicycorp.phonemanage.core.RfSurveyStore: void markRequesting(java.lang.String,java.lang.String)
+com.spicycorp.phonemanage.core.CaptureRequestBuilder: com.atakmap.coremap.cot.event.CotEvent buildCaptureRequest(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,int)
+com.spicycorp.phonemanage.plugin.R$style: R$style()
+com.spicycorp.phonemanage.core.GeoChatBuilder: com.atakmap.coremap.cot.event.CotEvent buildDirectedGeoChat(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,boolean)
+com.spicycorp.phonemanage.core.CaptureSessionStore: CaptureSessionStore()
+com.spicycorp.phonemanage.core.RfSurveyStore$RequestState: com.spicycorp.phonemanage.core.RfSurveyStore$RequestState[] values()
+com.spicycorp.phonemanage.core.CaptureAuditCotHandler: com.atakmap.comms.CommsMapComponent$ImportResult toItemMetadata(com.atakmap.android.maps.MapItem,com.atakmap.coremap.cot.event.CotEvent,com.atakmap.coremap.cot.event.CotDetail)
+com.spicycorp.phonemanage.core.TakPhoneRegistry: void clear()
+com.spicycorp.phonemanage.core.RfSurveyStore: com.spicycorp.phonemanage.core.RfSurveyStore getInstance()
+com.spicycorp.phonemanage.ui.OperatorPaneDropDownReceiver: void switchTab(java.lang.String)
+com.spicycorp.phonemanage.plugin.R: R()
+com.spicycorp.phonemanage.core.RfSurveyStore$RequestState: RfSurveyStore$RequestState(java.lang.String,int)
+com.spicycorp.phonemanage.core.TakPhoneRegistry: java.util.Collection all()
+com.spicycorp.phonemanage.core.TakPhoneRegistry$Lens: TakPhoneRegistry$Lens(java.lang.String,int)
+com.spicycorp.phonemanage.core.CaptureSessionStore: void clearActive(java.lang.String)
+com.spicycorp.phonemanage.core.TakPhoneCotHandler: TakPhoneCotHandler()
+com.spicycorp.phonemanage.core.MockPhoneSpawner: void spawn(android.content.Context,com.atakmap.android.maps.MapView)
+com.spicycorp.phonemanage.plugin.R$drawable: R$drawable()
+com.spicycorp.phonemanage.PhoneManagePlugin: void onStart()
+com.spicycorp.phonemanage.core.ChatThreadStore: void append(java.lang.String,com.spicycorp.phonemanage.core.ChatThreadStore$ChatMessage)
+com.spicycorp.phonemanage.PhoneManageMapComponent: void onCreate(android.content.Context,android.content.Intent,com.atakmap.android.maps.MapView)
+com.spicycorp.phonemanage.core.TakPhoneCotHandler: boolean toCotDetail(com.atakmap.android.maps.MapItem,com.atakmap.coremap.cot.event.CotEvent,com.atakmap.coremap.cot.event.CotDetail)
+com.spicycorp.phonemanage.core.TakServerStatus: boolean isApiAvailable()
+com.spicycorp.phonemanage.core.ChatThreadStore: void clearThread(java.lang.String)
+com.spicycorp.phonemanage.core.ChatThreadStore$ChatMessage$Direction: com.spicycorp.phonemanage.core.ChatThreadStore$ChatMessage$Direction[] values()
+com.spicycorp.phonemanage.ui.OperatorPaneDropDownReceiver: void bindServerStatus()
+com.spicycorp.phonemanage.core.CaptureSessionStore: void setActive(java.lang.String,com.spicycorp.phonemanage.core.CaptureSessionStore$CaptureSession)
+com.spicycorp.phonemanage.ui.OperatorPaneDropDownReceiver: void notImplementedToast()
+com.spicycorp.phonemanage.core.TakPhoneRegistry: com.spicycorp.phonemanage.core.TakPhoneRegistry$TakPhoneRecord get(java.lang.String)

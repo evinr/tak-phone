@@ -1,0 +1,20 @@
+{
+  "version": 3,
+  "artifactType": {
+    "type": "LINKED_RESOURCES_BINARY_FORMAT",
+    "kind": "Directory"
+  },
+  "applicationId": "com.spicycorp.phonemanage.oss.plugin",
+  "variantName": "civRelease",
+  "elements": [
+    {
+      "type": "SINGLE",
+      "filters": [],
+      "attributes": [],
+      "versionCode": 1,
+      "versionName": "1.0 () - [5.6.0]",
+      "outputFile": "linked-resources-binary-format-civRelease.ap_"
+    }
+  ],
+  "elementType": "File"
+}

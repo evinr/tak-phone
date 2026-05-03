@@ -1,0 +1,397 @@
+# compiler: R8
+# compiler_version: 8.13.6
+# min_api: 21
+# common_typos_disable
+# {"id":"com.android.tools.r8.mapping","version":"2.2"}
+# pg_map_id: 669c4e050cc028234463a4bf491af09a3bfd11ce1e7f40173a97682e5f1cf497
+# pg_map_hash: SHA-256 669c4e050cc028234463a4bf491af09a3bfd11ce1e7f40173a97682e5f1cf497
+com.spicycorp.phonemanage.PhoneManageMapComponent -> com.spicycorp.phonemanage.PhoneManageMapComponent:
+# {"id":"sourceFile","fileName":"PhoneManageMapComponent.java"}
+    1:4:void <init>():14:14 -> <init>
+    1:1:void onCreate(android.content.Context,android.content.Intent,com.atakmap.android.maps.MapView):25:25 -> onCreate
+    2:2:void onCreate(android.content.Context,android.content.Intent,com.atakmap.android.maps.MapView):27:27 -> onCreate
+    3:6:void onCreate(android.content.Context,android.content.Intent,com.atakmap.android.maps.MapView):29:32 -> onCreate
+    7:7:void onCreate(android.content.Context,android.content.Intent,com.atakmap.android.maps.MapView):41:41 -> onCreate
+    1:7:void onDestroyImpl(android.content.Context,com.atakmap.android.maps.MapView):46:46 -> onDestroyImpl
+    8:11:void onDestroyImpl(android.content.Context,com.atakmap.android.maps.MapView):47:47 -> onDestroyImpl
+    12:20:void onDestroyImpl(android.content.Context,com.atakmap.android.maps.MapView):48:48 -> onDestroyImpl
+    21:26:void onDestroyImpl(android.content.Context,com.atakmap.android.maps.MapView):49:49 -> onDestroyImpl
+    27:29:void onDestroyImpl(android.content.Context,com.atakmap.android.maps.MapView):50:50 -> onDestroyImpl
+com.spicycorp.phonemanage.PhoneManagePlugin -> com.spicycorp.phonemanage.PhoneManagePlugin:
+# {"id":"sourceFile","fileName":"PhoneManagePlugin.java"}
+    1:3:void <init>(gov.tak.api.plugin.IServiceController):27:27 -> <init>
+    4:5:void <init>(gov.tak.api.plugin.IServiceController):28:28 -> <init>
+    6:15:void <init>(gov.tak.api.plugin.IServiceController):30:30 -> <init>
+    16:21:void <init>(gov.tak.api.plugin.IServiceController):32:32 -> <init>
+    22:26:void <init>(gov.tak.api.plugin.IServiceController):33:33 -> <init>
+    27:36:void <init>(gov.tak.api.plugin.IServiceController):36:36 -> <init>
+    37:42:void <init>(gov.tak.api.plugin.IServiceController):38:38 -> <init>
+    43:48:void <init>(gov.tak.api.plugin.IServiceController):39:39 -> <init>
+    49:62:void <init>(gov.tak.api.plugin.IServiceController):41:41 -> <init>
+    63:76:void <init>(gov.tak.api.plugin.IServiceController):40:40 -> <init>
+    77:82:void <init>(gov.tak.api.plugin.IServiceController):44:44 -> <init>
+    83:90:void <init>(gov.tak.api.plugin.IServiceController):51:51 -> <init>
+    91:97:void <init>(gov.tak.api.plugin.IServiceController):52:52 -> <init>
+    1:4:void onStart():57:57 -> onStart
+    5:9:void onStart():58:58 -> onStart
+    10:15:void onStart():61:61 -> onStart
+    16:19:void onStart():62:62 -> onStart
+    20:26:void onStart():63:63 -> onStart
+    27:33:void onStart():64:64 -> onStart
+    1:4:void onStop():70:70 -> onStop
+    5:9:void onStop():71:71 -> onStop
+    10:13:void onStop():74:74 -> onStop
+    14:19:void onStop():75:75 -> onStop
+    20:27:void onStop():77:77 -> onStop
+com.spicycorp.phonemanage.PhoneManagePlugin$1 -> com.spicycorp.phonemanage.PhoneManagePlugin$1:
+# {"id":"sourceFile","fileName":"PhoneManagePlugin.java"}
+    1:6:void <init>(com.spicycorp.phonemanage.PhoneManagePlugin):44:44 -> <init>
+    1:15:void onClick(gov.tak.api.ui.ToolbarItem):47:47 -> onClick
+com.spicycorp.phonemanage.core.AtakVideoLauncher -> com.spicycorp.phonemanage.core.AtakVideoLauncher:
+# {"id":"sourceFile","fileName":"AtakVideoLauncher.java"}
+    1:4:void <init>():18:18 -> <init>
+    1:1:void launch(android.content.Context,java.lang.String,java.lang.String,java.lang.String,java.lang.String):22:22 -> launch
+    2:2:void launch(android.content.Context,java.lang.String,java.lang.String,java.lang.String,java.lang.String):24:24 -> launch
+com.spicycorp.phonemanage.core.CaptureAuditCotHandler -> com.spicycorp.phonemanage.core.CaptureAuditCotHandler:
+# {"id":"sourceFile","fileName":"CaptureAuditCotHandler.java"}
+    1:6:void <init>():31:31 -> <init>
+    1:3:com.atakmap.comms.CommsMapComponent$ImportResult toItemMetadata(com.atakmap.android.maps.MapItem,com.atakmap.coremap.cot.event.CotEvent,com.atakmap.coremap.cot.event.CotDetail):36:36 -> toItemMetadata
+com.spicycorp.phonemanage.core.CaptureAuditStore -> com.spicycorp.phonemanage.core.CaptureAuditStore:
+# {"id":"sourceFile","fileName":"CaptureAuditStore.java"}
+    1:8:void <clinit>():41:41 -> <clinit>
+    1:4:void <init>():47:47 -> <init>
+    1:3:com.spicycorp.phonemanage.core.CaptureAuditStore getInstance():44:44 -> getInstance
+    1:3:java.util.List listFor(java.lang.String):58:58 -> listFor
+com.spicycorp.phonemanage.core.CaptureAuditStore$AuditEntry -> com.spicycorp.phonemanage.core.CaptureAuditStore$AuditEntry:
+# {"id":"sourceFile","fileName":"CaptureAuditStore.java"}
+    1:3:void <init>(java.lang.String,java.lang.String,java.lang.String,java.lang.String,long,long,java.lang.String):30:30 -> <init>
+    4:5:void <init>(java.lang.String,java.lang.String,java.lang.String,java.lang.String,long,long,java.lang.String):31:31 -> <init>
+    6:7:void <init>(java.lang.String,java.lang.String,java.lang.String,java.lang.String,long,long,java.lang.String):32:32 -> <init>
+    8:9:void <init>(java.lang.String,java.lang.String,java.lang.String,java.lang.String,long,long,java.lang.String):33:33 -> <init>
+    10:11:void <init>(java.lang.String,java.lang.String,java.lang.String,java.lang.String,long,long,java.lang.String):34:34 -> <init>
+    12:13:void <init>(java.lang.String,java.lang.String,java.lang.String,java.lang.String,long,long,java.lang.String):35:35 -> <init>
+    14:15:void <init>(java.lang.String,java.lang.String,java.lang.String,java.lang.String,long,long,java.lang.String):36:36 -> <init>
+    16:18:void <init>(java.lang.String,java.lang.String,java.lang.String,java.lang.String,long,long,java.lang.String):37:37 -> <init>
+com.spicycorp.phonemanage.core.CaptureRequestBuilder -> com.spicycorp.phonemanage.core.CaptureRequestBuilder:
+# {"id":"sourceFile","fileName":"CaptureRequestBuilder.java"}
+    1:4:void <init>():15:15 -> <init>
+    1:8:com.atakmap.coremap.cot.event.CotEvent buildCaptureRequest(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,int):24:24 -> buildCaptureRequest
+com.spicycorp.phonemanage.core.CaptureSessionStore -> com.spicycorp.phonemanage.core.CaptureSessionStore:
+# {"id":"sourceFile","fileName":"CaptureSessionStore.java"}
+    1:8:void <clinit>():39:39 -> <clinit>
+    1:4:void <init>():45:45 -> <init>
+    1:3:com.spicycorp.phonemanage.core.CaptureSessionStore getInstance():42:42 -> getInstance
+com.spicycorp.phonemanage.core.CaptureSessionStore$CaptureSession -> com.spicycorp.phonemanage.core.CaptureSessionStore$CaptureSession:
+# {"id":"sourceFile","fileName":"CaptureSessionStore.java"}
+    1:3:void <init>(java.lang.String,java.lang.String,java.lang.String,java.lang.String,com.spicycorp.phonemanage.core.TakPhoneRegistry$Lens,long,java.lang.String):28:28 -> <init>
+    4:5:void <init>(java.lang.String,java.lang.String,java.lang.String,java.lang.String,com.spicycorp.phonemanage.core.TakPhoneRegistry$Lens,long,java.lang.String):29:29 -> <init>
+    6:7:void <init>(java.lang.String,java.lang.String,java.lang.String,java.lang.String,com.spicycorp.phonemanage.core.TakPhoneRegistry$Lens,long,java.lang.String):30:30 -> <init>
+    8:9:void <init>(java.lang.String,java.lang.String,java.lang.String,java.lang.String,com.spicycorp.phonemanage.core.TakPhoneRegistry$Lens,long,java.lang.String):31:31 -> <init>
+    10:11:void <init>(java.lang.String,java.lang.String,java.lang.String,java.lang.String,com.spicycorp.phonemanage.core.TakPhoneRegistry$Lens,long,java.lang.String):32:32 -> <init>
+    12:13:void <init>(java.lang.String,java.lang.String,java.lang.String,java.lang.String,com.spicycorp.phonemanage.core.TakPhoneRegistry$Lens,long,java.lang.String):33:33 -> <init>
+    14:15:void <init>(java.lang.String,java.lang.String,java.lang.String,java.lang.String,com.spicycorp.phonemanage.core.TakPhoneRegistry$Lens,long,java.lang.String):34:34 -> <init>
+    16:18:void <init>(java.lang.String,java.lang.String,java.lang.String,java.lang.String,com.spicycorp.phonemanage.core.TakPhoneRegistry$Lens,long,java.lang.String):35:35 -> <init>
+com.spicycorp.phonemanage.core.ChatThreadStore -> com.spicycorp.phonemanage.core.ChatThreadStore:
+# {"id":"sourceFile","fileName":"ChatThreadStore.java"}
+    1:8:void <clinit>():40:40 -> <clinit>
+    1:4:void <init>():46:46 -> <init>
+    1:3:com.spicycorp.phonemanage.core.ChatThreadStore getInstance():43:43 -> getInstance
+    1:3:java.util.List threadFor(java.lang.String):53:53 -> threadFor
+com.spicycorp.phonemanage.core.ChatThreadStore$ChatMessage -> com.spicycorp.phonemanage.core.ChatThreadStore$ChatMessage:
+# {"id":"sourceFile","fileName":"ChatThreadStore.java"}
+    1:6:void <init>(com.spicycorp.phonemanage.core.ChatThreadStore$ChatMessage$Direction,java.lang.String,long,boolean,boolean):31:36 -> <init>
+com.spicycorp.phonemanage.core.ChatThreadStore$ChatMessage$Direction -> com.spicycorp.phonemanage.core.ChatThreadStore$ChatMessage$Direction:
+# {"id":"sourceFile","fileName":"ChatThreadStore.java"}
+    2:14:com.spicycorp.phonemanage.core.ChatThreadStore$ChatMessage$Direction[] $values():22:22 -> $values
+    1:27:void <clinit>():22:22 -> <clinit>
+    1:4:void <init>(java.lang.String,int):22:22 -> <init>
+    1:9:com.spicycorp.phonemanage.core.ChatThreadStore$ChatMessage$Direction valueOf(java.lang.String):22:22 -> valueOf
+    1:9:com.spicycorp.phonemanage.core.ChatThreadStore$ChatMessage$Direction[] values():22:22 -> values
+com.spicycorp.phonemanage.core.GeoChatBuilder -> com.spicycorp.phonemanage.core.GeoChatBuilder:
+# {"id":"sourceFile","fileName":"GeoChatBuilder.java"}
+    1:4:void <init>():14:14 -> <init>
+    1:8:com.atakmap.coremap.cot.event.CotEvent buildDirectedGeoChat(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,boolean):20:20 -> buildDirectedGeoChat
+com.spicycorp.phonemanage.core.GeoChatCotHandler -> com.spicycorp.phonemanage.core.GeoChatCotHandler:
+# {"id":"sourceFile","fileName":"GeoChatCotHandler.java"}
+    1:6:void <init>():21:21 -> <init>
+    1:3:com.atakmap.comms.CommsMapComponent$ImportResult toItemMetadata(com.atakmap.android.maps.MapItem,com.atakmap.coremap.cot.event.CotEvent,com.atakmap.coremap.cot.event.CotDetail):26:26 -> toItemMetadata
+com.spicycorp.phonemanage.core.MockPhoneSpawner -> com.spicycorp.phonemanage.core.MockPhoneSpawner:
+# {"id":"sourceFile","fileName":"MockPhoneSpawner.java"}
+    1:4:void <init>():19:19 -> <init>
+    1:8:void clear(android.content.Context,com.atakmap.android.maps.MapView):26:26 -> clear
+    1:8:void spawn(android.content.Context,com.atakmap.android.maps.MapView):22:22 -> spawn
+com.spicycorp.phonemanage.core.RfSurveyCotHandler -> com.spicycorp.phonemanage.core.RfSurveyCotHandler:
+# {"id":"sourceFile","fileName":"RfSurveyCotHandler.java"}
+    1:6:void <init>():21:21 -> <init>
+    1:3:com.atakmap.comms.CommsMapComponent$ImportResult toItemMetadata(com.atakmap.android.maps.MapItem,com.atakmap.coremap.cot.event.CotEvent,com.atakmap.coremap.cot.event.CotDetail):26:26 -> toItemMetadata
+com.spicycorp.phonemanage.core.RfSurveyRequestBuilder -> com.spicycorp.phonemanage.core.RfSurveyRequestBuilder:
+# {"id":"sourceFile","fileName":"RfSurveyRequestBuilder.java"}
+    1:4:void <init>():14:14 -> <init>
+    1:8:com.atakmap.coremap.cot.event.CotEvent buildRfSurveyRequest(java.lang.String,java.lang.String,java.lang.String,java.lang.String,int,java.lang.String):20:20 -> buildRfSurveyRequest
+com.spicycorp.phonemanage.core.RfSurveyStore -> com.spicycorp.phonemanage.core.RfSurveyStore:
+# {"id":"sourceFile","fileName":"RfSurveyStore.java"}
+    1:8:void <clinit>():71:71 -> <clinit>
+    1:4:void <init>():77:77 -> <init>
+    1:3:com.spicycorp.phonemanage.core.RfSurveyStore getInstance():74:74 -> getInstance
+com.spicycorp.phonemanage.core.RfSurveyStore$BleEntry -> com.spicycorp.phonemanage.core.RfSurveyStore$BleEntry:
+# {"id":"sourceFile","fileName":"RfSurveyStore.java"}
+    1:4:void <init>():53:53 -> <init>
+com.spicycorp.phonemanage.core.RfSurveyStore$CellEntry -> com.spicycorp.phonemanage.core.RfSurveyStore$CellEntry:
+# {"id":"sourceFile","fileName":"RfSurveyStore.java"}
+    1:4:void <init>():31:31 -> <init>
+com.spicycorp.phonemanage.core.RfSurveyStore$RequestState -> com.spicycorp.phonemanage.core.RfSurveyStore$RequestState:
+# {"id":"sourceFile","fileName":"RfSurveyStore.java"}
+    2:29:com.spicycorp.phonemanage.core.RfSurveyStore$RequestState[] $values():21:21 -> $values
+    1:57:void <clinit>():21:21 -> <clinit>
+    1:4:void <init>(java.lang.String,int):21:21 -> <init>
+    1:9:com.spicycorp.phonemanage.core.RfSurveyStore$RequestState valueOf(java.lang.String):21:21 -> valueOf
+    1:9:com.spicycorp.phonemanage.core.RfSurveyStore$RequestState[] values():21:21 -> values
+com.spicycorp.phonemanage.core.RfSurveyStore$RequestStatus -> com.spicycorp.phonemanage.core.RfSurveyStore$RequestStatus:
+# {"id":"sourceFile","fileName":"RfSurveyStore.java"}
+    1:3:void <init>():23:23 -> <init>
+    4:8:void <init>():26:26 -> <init>
+com.spicycorp.phonemanage.core.RfSurveyStore$RfSurveyRecord -> com.spicycorp.phonemanage.core.RfSurveyStore$RfSurveyRecord:
+# {"id":"sourceFile","fileName":"RfSurveyStore.java"}
+    1:3:void <init>():61:61 -> <init>
+    4:10:void <init>():66:66 -> <init>
+    11:17:void <init>():67:67 -> <init>
+    18:25:void <init>():68:68 -> <init>
+com.spicycorp.phonemanage.core.RfSurveyStore$WifiEntry -> com.spicycorp.phonemanage.core.RfSurveyStore$WifiEntry:
+# {"id":"sourceFile","fileName":"RfSurveyStore.java"}
+    1:4:void <init>():44:44 -> <init>
+com.spicycorp.phonemanage.core.TakPhoneCotHandler -> com.spicycorp.phonemanage.core.TakPhoneCotHandler:
+# {"id":"sourceFile","fileName":"TakPhoneCotHandler.java"}
+    1:6:void <init>():23:23 -> <init>
+    1:3:com.atakmap.comms.CommsMapComponent$ImportResult toItemMetadata(com.atakmap.android.maps.MapItem,com.atakmap.coremap.cot.event.CotEvent,com.atakmap.coremap.cot.event.CotDetail):28:28 -> toItemMetadata
+com.spicycorp.phonemanage.core.TakPhoneRegistry -> com.spicycorp.phonemanage.core.TakPhoneRegistry:
+# {"id":"sourceFile","fileName":"TakPhoneRegistry.java"}
+    1:8:void <clinit>():57:57 -> <clinit>
+    1:4:void <init>():63:63 -> <init>
+    1:3:java.util.Collection all():74:74 -> all
+    1:3:com.spicycorp.phonemanage.core.TakPhoneRegistry getInstance():60:60 -> getInstance
+com.spicycorp.phonemanage.core.TakPhoneRegistry$Lens -> com.spicycorp.phonemanage.core.TakPhoneRegistry$Lens:
+# {"id":"sourceFile","fileName":"TakPhoneRegistry.java"}
+    2:14:com.spicycorp.phonemanage.core.TakPhoneRegistry$Lens[] $values():20:20 -> $values
+    1:27:void <clinit>():20:20 -> <clinit>
+    1:4:void <init>(java.lang.String,int):20:20 -> <init>
+    1:9:com.spicycorp.phonemanage.core.TakPhoneRegistry$Lens valueOf(java.lang.String):20:20 -> valueOf
+    1:9:com.spicycorp.phonemanage.core.TakPhoneRegistry$Lens[] values():20:20 -> values
+com.spicycorp.phonemanage.core.TakPhoneRegistry$TakPhoneRecord -> com.spicycorp.phonemanage.core.TakPhoneRegistry$TakPhoneRecord:
+# {"id":"sourceFile","fileName":"TakPhoneRegistry.java"}
+    1:1:void <init>(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,int,int,java.lang.String,long,double,double):42:42 -> <init>
+    2:2:void <init>(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,int,int,java.lang.String,long,double,double):34:34 -> <init>
+    3:13:void <init>(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,int,int,java.lang.String,long,double,double):43:53 -> <init>
+com.spicycorp.phonemanage.core.TakServerStatus -> com.spicycorp.phonemanage.core.TakServerStatus:
+# {"id":"sourceFile","fileName":"TakServerStatus.java"}
+    1:8:void <clinit>():28:28 -> <clinit>
+    1:3:void <init>():55:55 -> <init>
+    4:14:void <init>():34:34 -> <init>
+    15:22:void <init>():35:35 -> <init>
+    23:25:void <init>():37:37 -> <init>
+    26:28:void <init>():38:38 -> <init>
+    29:30:void <init>():40:40 -> <init>
+    31:37:void <init>():43:43 -> <init>
+    38:41:void <init>():56:56 -> <init>
+    1:1:java.util.List -$$Nest$fgetlisteners(com.spicycorp.phonemanage.core.TakServerStatus):0:0 -> a
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:1:android.os.Handler -$$Nest$fgetmainHandler(com.spicycorp.phonemanage.core.TakServerStatus):0:0 -> b
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:3:com.spicycorp.phonemanage.core.TakServerStatus getInstance():31:31 -> getInstance
+    1:3:java.lang.String getServerHost():65:65 -> getServerHost
+    1:8:java.lang.String getServerLabel():73:73 -> getServerLabel
+    1:3:int getServerPort():69:69 -> getServerPort
+    1:3:boolean isApiAvailable():77:77 -> isApiAvailable
+    1:3:boolean isConnected():60:60 -> isConnected
+    4:6:boolean isConnected():61:61 -> isConnected
+    1:3:void notifyListeners():155:155 -> notifyListeners
+    4:10:void notifyListeners():156:156 -> notifyListeners
+    11:12:void notifyListeners():157:158 -> notifyListeners
+    13:26:void notifyListeners():158:158 -> notifyListeners
+    27:34:void notifyListeners():159:159 -> notifyListeners
+    35:36:void notifyListeners():157:157 -> notifyListeners
+    9:13:boolean objEquals(java.lang.Object,java.lang.Object):164:164 -> objEquals
+    2:3:void refresh():103:103 -> refresh
+    4:5:void refresh():104:104 -> refresh
+    6:10:void refresh():105:105 -> refresh
+    11:20:void refresh():113:113 -> refresh
+    21:24:void refresh():114:114 -> refresh
+    25:30:void refresh():116:116 -> refresh
+    31:33:void refresh():117:117 -> refresh
+    34:35:void refresh():118:118 -> refresh
+    36:41:void refresh():119:119 -> refresh
+    42:47:void refresh():120:120 -> refresh
+    48:53:void refresh():121:121 -> refresh
+    54:57:void refresh():123:123 -> refresh
+    58:75:void refresh():124:124 -> refresh
+    76:89:void refresh():129:129 -> refresh
+    90:113:void refresh():132:132 -> refresh
+    114:115:void refresh():136:136 -> refresh
+    116:141:void refresh():137:137 -> refresh
+    142:143:void refresh():140:140 -> refresh
+    144:145:void refresh():141:141 -> refresh
+    146:147:void refresh():142:142 -> refresh
+    148:151:void refresh():143:143 -> refresh
+    152:162:void refresh():146:146 -> refresh
+    163:165:void refresh():149:149 -> refresh
+    166:169:void refresh():151:151 -> refresh
+    4:6:void registerListener(com.spicycorp.phonemanage.core.TakServerStatus$Listener):82:82 -> registerListener
+    7:22:void registerListener(com.spicycorp.phonemanage.core.TakServerStatus$Listener):83:83 -> registerListener
+    23:31:void registerListener(com.spicycorp.phonemanage.core.TakServerStatus$Listener):84:84 -> registerListener
+    32:38:void registerListener(com.spicycorp.phonemanage.core.TakServerStatus$Listener):85:85 -> registerListener
+    39:47:void registerListener(com.spicycorp.phonemanage.core.TakServerStatus$Listener):86:86 -> registerListener
+    48:51:void registerListener(com.spicycorp.phonemanage.core.TakServerStatus$Listener):88:88 -> registerListener
+    4:6:void unregisterListener(com.spicycorp.phonemanage.core.TakServerStatus$Listener):93:93 -> unregisterListener
+    7:11:void unregisterListener(com.spicycorp.phonemanage.core.TakServerStatus$Listener):94:94 -> unregisterListener
+    12:19:void unregisterListener(com.spicycorp.phonemanage.core.TakServerStatus$Listener):95:95 -> unregisterListener
+    20:29:void unregisterListener(com.spicycorp.phonemanage.core.TakServerStatus$Listener):96:96 -> unregisterListener
+    30:33:void unregisterListener(com.spicycorp.phonemanage.core.TakServerStatus$Listener):98:98 -> unregisterListener
+com.spicycorp.phonemanage.core.TakServerStatus$1 -> com.spicycorp.phonemanage.core.TakServerStatus$1:
+# {"id":"sourceFile","fileName":"TakServerStatus.java"}
+    1:6:void <init>(com.spicycorp.phonemanage.core.TakServerStatus):43:43 -> <init>
+    1:5:void run():46:46 -> run
+    6:12:void run():47:47 -> run
+    13:24:void run():48:48 -> run
+    25:38:void run():49:49 -> run
+    39:42:void run():51:51 -> run
+com.spicycorp.phonemanage.core.TakServerStatus$Listener -> com.spicycorp.phonemanage.core.TakServerStatus$Listener:
+# {"id":"sourceFile","fileName":"TakServerStatus.java"}
+com.spicycorp.phonemanage.plugin.BuildConfig -> com.spicycorp.phonemanage.plugin.BuildConfig:
+# {"id":"sourceFile","fileName":"BuildConfig.java"}
+    1:4:void <init>():6:6 -> <init>
+com.spicycorp.phonemanage.ui.OperatorPaneDropDownReceiver -> com.spicycorp.phonemanage.ui.OperatorPaneDropDownReceiver:
+# {"id":"sourceFile","fileName":"OperatorPaneDropDownReceiver.java"}
+    1:3:void <init>(com.atakmap.android.maps.MapView,android.content.Context):50:50 -> <init>
+    4:5:void <init>(com.atakmap.android.maps.MapView,android.content.Context):51:51 -> <init>
+    6:7:void <init>(com.atakmap.android.maps.MapView,android.content.Context):52:52 -> <init>
+    8:14:void <init>(com.atakmap.android.maps.MapView,android.content.Context):53:53 -> <init>
+    15:20:void <init>(com.atakmap.android.maps.MapView,android.content.Context):54:54 -> <init>
+    21:23:void <init>(com.atakmap.android.maps.MapView,android.content.Context):56:56 -> <init>
+    24:27:void <init>(com.atakmap.android.maps.MapView,android.content.Context):57:57 -> <init>
+    1:1:void $r8$lambda$6wa-4ZbLmH_qGqwi7DegEcP9sWE(com.spicycorp.phonemanage.ui.OperatorPaneDropDownReceiver,android.view.View):0:0 -> a
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:1:void $r8$lambda$VaValWoTInqvAaw56U_99G3NyzU(com.spicycorp.phonemanage.ui.OperatorPaneDropDownReceiver,android.view.View):0:0 -> b
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:10:void bindPhonesList():111:111 -> bindPhonesList
+    11:18:void bindPhonesList():112:112 -> bindPhonesList
+    19:26:void bindPhonesList():113:113 -> bindPhonesList
+    27:47:void bindPhonesList():115:115 -> bindPhonesList
+    48:51:void bindPhonesList():116:116 -> bindPhonesList
+    52:56:void bindPhonesList():117:117 -> bindPhonesList
+    57:60:void bindPhonesList():119:119 -> bindPhonesList
+    1:3:void bindProvisioning():125:125 -> bindProvisioning
+    4:6:void bindProvisioning():126:126 -> bindProvisioning
+    7:9:void bindProvisioning():127:127 -> bindProvisioning
+    10:13:void bindProvisioning():128:128 -> bindProvisioning
+    1:10:void bindServerStatus():136:136 -> bindServerStatus
+    11:23:void bindServerStatus():137:137 -> bindServerStatus
+    24:27:void bindServerStatus():140:140 -> bindServerStatus
+    28:35:void bindServerStatus():141:141 -> bindServerStatus
+    36:42:void bindServerStatus():142:142 -> bindServerStatus
+    43:46:void bindServerStatus():143:143 -> bindServerStatus
+    47:52:void bindServerStatus():146:146 -> bindServerStatus
+    53:56:void bindServerStatus():147:147 -> bindServerStatus
+    57:64:void bindServerStatus():148:148 -> bindServerStatus
+    65:84:void bindServerStatus():150:150 -> bindServerStatus
+    85:96:void bindServerStatus():151:151 -> bindServerStatus
+    97:100:void bindServerStatus():152:152 -> bindServerStatus
+    101:107:void bindServerStatus():154:154 -> bindServerStatus
+    108:111:void bindServerStatus():156:156 -> bindServerStatus
+    1:10:void bindTailscaleStatus():160:160 -> bindTailscaleStatus
+    11:20:void bindTailscaleStatus():161:161 -> bindTailscaleStatus
+    21:32:void bindTailscaleStatus():162:162 -> bindTailscaleStatus
+    33:39:void bindTailscaleStatus():164:164 -> bindTailscaleStatus
+    40:48:void bindTailscaleStatus():167:167 -> bindTailscaleStatus
+    1:1:void $r8$lambda$kGp04kZFBnk19odFCd79pqV47FI(com.spicycorp.phonemanage.ui.OperatorPaneDropDownReceiver,android.view.View):0:0 -> c
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:1:void $r8$lambda$n6G7NryzKb_pUp1UWmBxgNuSmZ8(com.spicycorp.phonemanage.ui.OperatorPaneDropDownReceiver,android.view.View):0:0 -> d
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:1:void $r8$lambda$r4sc3Auos5Yn2uE72gU_eiTy3MU(com.spicycorp.phonemanage.ui.OperatorPaneDropDownReceiver,android.view.View):0:0 -> e
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:1:void $r8$lambda$tnOv76ONNZlTio4ogHIdWBg_XZw(com.spicycorp.phonemanage.ui.OperatorPaneDropDownReceiver,android.view.View):0:0 -> f
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:4:void lambda$bindTailscaleStatus$2(android.view.View):167:167 -> lambda$bindTailscaleStatus$2
+    1:4:void lambda$wireProvisioningTools$4(android.view.View):179:179 -> lambda$wireProvisioningTools$4
+    1:4:void lambda$wireProvisioningTools$5(android.view.View):180:180 -> lambda$wireProvisioningTools$5
+    1:4:void lambda$wireServerActions$3(android.view.View):173:173 -> lambda$wireServerActions$3
+    1:6:void lambda$wireTabs$0(android.view.View):78:78 -> lambda$wireTabs$0
+    1:6:void lambda$wireTabs$1(android.view.View):79:79 -> lambda$wireTabs$1
+    1:13:void notImplementedToast():200:200 -> notImplementedToast
+    3:8:void onReceive(android.content.Context,android.content.Intent):62:62 -> onReceive
+    9:35:void onReceive(android.content.Context,android.content.Intent):63:63 -> onReceive
+    36:50:void onReceive(android.content.Context,android.content.Intent):64:64 -> onReceive
+    51:56:void onReceive(android.content.Context,android.content.Intent):65:65 -> onReceive
+    1:5:void switchTab(java.lang.String):83:87 -> switchTab
+    6:7:void switchTab(java.lang.String):89:90 -> switchTab
+    8:10:void switchTab(java.lang.String):92:94 -> switchTab
+    11:14:void switchTab(java.lang.String):96:99 -> switchTab
+    15:15:void switchTab(java.lang.String):102:102 -> switchTab
+    16:16:void switchTab(java.lang.String):104:104 -> switchTab
+    1:10:void wireProvisioningTools():177:177 -> wireProvisioningTools
+    11:22:void wireProvisioningTools():178:178 -> wireProvisioningTools
+    23:32:void wireProvisioningTools():179:179 -> wireProvisioningTools
+    33:41:void wireProvisioningTools():180:180 -> wireProvisioningTools
+    1:12:void wireServerActions():172:172 -> wireServerActions
+    13:21:void wireServerActions():173:173 -> wireServerActions
+    1:10:void wireTabs():75:75 -> wireTabs
+    11:20:void wireTabs():76:76 -> wireTabs
+    21:28:void wireTabs():78:78 -> wireTabs
+    29:37:void wireTabs():79:79 -> wireTabs
+com.spicycorp.phonemanage.ui.OperatorPaneDropDownReceiver$$ExternalSyntheticApiModelOutline0 -> atakplugin.TakPhoneManager.a:
+# {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
+# {"id":"com.android.tools.r8.synthesized"}
+    1:1:int atakplugin.TakPhoneManager.OperatorPaneDropDownReceiver$$ExternalSyntheticApiModelOutline0.m(android.content.res.Resources,int,android.content.res.Resources$Theme):0:0 -> a
+      # {"id":"com.android.tools.r8.synthesized"}
+com.spicycorp.phonemanage.ui.OperatorPaneDropDownReceiver$$ExternalSyntheticLambda1 -> atakplugin.TakPhoneManager.b:
+# {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
+# {"id":"com.android.tools.r8.synthesized"}
+    com.spicycorp.phonemanage.ui.OperatorPaneDropDownReceiver com.spicycorp.phonemanage.ui.OperatorPaneDropDownReceiver$$InternalSyntheticLambda$1$0b099c3aac9efa323238648cbbba2c9e914d6173a27ae891896cecce162be5bc$0.f$0 -> a
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:1:void atakplugin.TakPhoneManager.OperatorPaneDropDownReceiver$$ExternalSyntheticLambda1.<init>(com.spicycorp.phonemanage.ui.OperatorPaneDropDownReceiver):0:0 -> <init>
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:1:void atakplugin.TakPhoneManager.OperatorPaneDropDownReceiver$$ExternalSyntheticLambda1.onClick(android.view.View):0:0 -> onClick
+      # {"id":"com.android.tools.r8.synthesized"}
+com.spicycorp.phonemanage.ui.OperatorPaneDropDownReceiver$$ExternalSyntheticLambda2 -> atakplugin.TakPhoneManager.c:
+# {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
+# {"id":"com.android.tools.r8.synthesized"}
+    com.spicycorp.phonemanage.ui.OperatorPaneDropDownReceiver com.spicycorp.phonemanage.ui.OperatorPaneDropDownReceiver$$InternalSyntheticLambda$1$0b099c3aac9efa323238648cbbba2c9e914d6173a27ae891896cecce162be5bc$1.f$0 -> a
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:1:void atakplugin.TakPhoneManager.OperatorPaneDropDownReceiver$$ExternalSyntheticLambda2.<init>(com.spicycorp.phonemanage.ui.OperatorPaneDropDownReceiver):0:0 -> <init>
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:1:void atakplugin.TakPhoneManager.OperatorPaneDropDownReceiver$$ExternalSyntheticLambda2.onClick(android.view.View):0:0 -> onClick
+      # {"id":"com.android.tools.r8.synthesized"}
+com.spicycorp.phonemanage.ui.OperatorPaneDropDownReceiver$$ExternalSyntheticLambda3 -> atakplugin.TakPhoneManager.d:
+# {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
+# {"id":"com.android.tools.r8.synthesized"}
+    com.spicycorp.phonemanage.ui.OperatorPaneDropDownReceiver com.spicycorp.phonemanage.ui.OperatorPaneDropDownReceiver$$InternalSyntheticLambda$1$6277063a44f973a82b368a3574f9932d3bfc8eef8bf01ed94061047353c924d5$0.f$0 -> a
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:1:void atakplugin.TakPhoneManager.OperatorPaneDropDownReceiver$$ExternalSyntheticLambda3.<init>(com.spicycorp.phonemanage.ui.OperatorPaneDropDownReceiver):0:0 -> <init>
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:1:void atakplugin.TakPhoneManager.OperatorPaneDropDownReceiver$$ExternalSyntheticLambda3.onClick(android.view.View):0:0 -> onClick
+      # {"id":"com.android.tools.r8.synthesized"}
+com.spicycorp.phonemanage.ui.OperatorPaneDropDownReceiver$$ExternalSyntheticLambda4 -> atakplugin.TakPhoneManager.e:
+# {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
+# {"id":"com.android.tools.r8.synthesized"}
+    com.spicycorp.phonemanage.ui.OperatorPaneDropDownReceiver com.spicycorp.phonemanage.ui.OperatorPaneDropDownReceiver$$InternalSyntheticLambda$1$720fa63ed1026a2b002a6b70daa4a9dfb35e3c35520bf4c980b1a87459802d4b$0.f$0 -> a
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:1:void atakplugin.TakPhoneManager.OperatorPaneDropDownReceiver$$ExternalSyntheticLambda4.<init>(com.spicycorp.phonemanage.ui.OperatorPaneDropDownReceiver):0:0 -> <init>
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:1:void atakplugin.TakPhoneManager.OperatorPaneDropDownReceiver$$ExternalSyntheticLambda4.onClick(android.view.View):0:0 -> onClick
+      # {"id":"com.android.tools.r8.synthesized"}
+com.spicycorp.phonemanage.ui.OperatorPaneDropDownReceiver$$ExternalSyntheticLambda5 -> atakplugin.TakPhoneManager.f:
+# {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
+# {"id":"com.android.tools.r8.synthesized"}
+    com.spicycorp.phonemanage.ui.OperatorPaneDropDownReceiver com.spicycorp.phonemanage.ui.OperatorPaneDropDownReceiver$$InternalSyntheticLambda$1$c6ed3f439f3dd1aa1b35be6a76bf2027b02e2bb6f2a3d26dada6a01678650156$0.f$0 -> a
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:1:void atakplugin.TakPhoneManager.OperatorPaneDropDownReceiver$$ExternalSyntheticLambda5.<init>(com.spicycorp.phonemanage.ui.OperatorPaneDropDownReceiver):0:0 -> <init>
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:1:void atakplugin.TakPhoneManager.OperatorPaneDropDownReceiver$$ExternalSyntheticLambda5.onClick(android.view.View):0:0 -> onClick
+      # {"id":"com.android.tools.r8.synthesized"}
+com.spicycorp.phonemanage.ui.OperatorPaneDropDownReceiver$$ExternalSyntheticLambda6 -> atakplugin.TakPhoneManager.g:
+# {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
+# {"id":"com.android.tools.r8.synthesized"}
+    com.spicycorp.phonemanage.ui.OperatorPaneDropDownReceiver com.spicycorp.phonemanage.ui.OperatorPaneDropDownReceiver$$InternalSyntheticLambda$1$c6ed3f439f3dd1aa1b35be6a76bf2027b02e2bb6f2a3d26dada6a01678650156$1.f$0 -> a
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:1:void atakplugin.TakPhoneManager.OperatorPaneDropDownReceiver$$ExternalSyntheticLambda6.<init>(com.spicycorp.phonemanage.ui.OperatorPaneDropDownReceiver):0:0 -> <init>
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:1:void atakplugin.TakPhoneManager.OperatorPaneDropDownReceiver$$ExternalSyntheticLambda6.onClick(android.view.View):0:0 -> onClick
+      # {"id":"com.android.tools.r8.synthesized"}

@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TAK Phone Manager (OSS)</string>
+    <string name="toolbar_label">Phone Manage (OSS)</string>
+    <string name="plugin_description">TAK Phone Manager — OSS reference build (UI shell only)</string>
+    <string name="pm_oss_not_implemented">Not implemented in OSS build</string>
+
+    <!-- Tab strip -->
+    <string name="pm_tab_phones">Phones</string>
+    <string name="pm_tab_provisioning">Provisioning</string>
+
+    <!-- Phones list -->
+    <string name="pm_phones_header">TAK Phones</string>
+    <string name="pm_phones_count_template">(%1$d)</string>
+    <string name="pm_phones_empty">No TAK Phones detected.\nPhones appear here when they connect to the TAK Server.</string>
+
+    <!-- Phone list item -->
+    <string name="pm_battery_template">%1$d%%</string>
+    <string name="pm_pli_template">PLI %1$s</string>
+    <string name="pm_capability_video">VIDEO</string>
+    <string name="pm_capability_audio">AUDIO</string>
+
+    <!-- Phone detail -->
+    <string name="pm_detail_back">Back</string>
+    <string name="pm_detail_back_glyph">←</string>
+    <string name="pm_detail_label_group_role">Group/Role:</string>
+    <string name="pm_detail_label_last_pli">Last PLI:</string>
+    <string name="pm_detail_label_battery">Battery:</string>
+    <string name="pm_detail_label_position">Position:</string>
+    <string name="pm_detail_label_mesh">Mesh:</string>
+    <string name="pm_detail_stream_ip">Stream IP:</string>
+    <string name="pm_detail_stream_unavailable">Stream not advertised by phone</string>
+    <string name="pm_no_stream_ip_fmt">No stream IP for %1$s — phone hasn\'t advertised it</string>
+    <string name="pm_detail_mesh_value">n/a (hackathon)</string>
+    <string name="pm_detail_capabilities_label">Capabilities:</string>
+    <string name="pm_detail_actions_header">Actions</string>
+    <string name="pm_btn_send_message">Send Message</string>
+    <string name="pm_btn_request_video">Request Video</string>
+    <string name="pm_btn_request_audio">Request Audio</string>
+    <string name="pm_btn_stop">Stop Capture</string>
+    <string name="pm_btn_ping">Ping</string>
+    <string name="pm_btn_rf_audit">RF Audit</string>
+    <string name="pm_rf_audit_title">RF Audit — %1$s</string>
+    <string name="pm_rf_audit_no_data">No RF survey data on record. The phone hasn\'t sent one yet.</string>
+    <string name="pm_rf_audit_section_cells">Cells (%1$d)</string>
+    <string name="pm_rf_audit_section_wifi">WiFi (%1$d)</string>
+    <string name="pm_rf_audit_section_ble">Bluetooth (%1$d)</string>
+    <string name="pm_rf_audit_received_fmt">Received %1$s ago</string>
+    <string name="pm_rf_audit_new_fmt">New RF survey from %1$s</string>
+    <string name="pm_rf_audit_requesting_fmt">Requesting RF survey from %1$s…</string>
+    <string name="pm_rf_audit_requesting_hint">(can take 5–15 seconds; cell/wifi/ble scan in progress)</string>
+    <string name="pm_rf_audit_requesting_with_stale_fmt">Requesting fresh survey… Showing last-known (received %1$s ago)</string>
+    <string name="pm_rf_audit_complete_fmt">Survey complete (received %1$s ago)</string>
+    <string name="pm_rf_audit_timeout">Survey timed out. Phone didn\'t respond within 30 seconds.</string>
+    <string name="pm_rf_audit_timeout_hint">(STS phone\'s request handler may not be deployed yet.)</string>
+    <string name="pm_rf_audit_error_fmt">Survey failed: %1$s</string>
+    <string name="pm_rf_audit_idle">No RF survey on record. Tap \'Refresh\' to request one.</string>
+    <string name="pm_btn_refresh">Refresh</string>
+    <!-- Lens toggle -->
+    <string name="pm_lens_label">Camera:</string>
+    <string name="pm_lens_front">FRONT</string>
+    <string name="pm_lens_rear">REAR</string>
+
+    <!-- Inline chat -->
+    <string name="pm_chat_header">Messages</string>
+    <string name="pm_chat_empty">No messages.</string>
+    <string name="pm_compose_hint">Message…</string>
+    <string name="pm_compose_send">Send</string>
+    <string name="pm_compose_emergency">!</string>
+    <string name="pm_compose_autoreply">Auto-reply</string>
+    <string name="pm_chat_emergency_label">EMERGENCY</string>
+    <string name="pm_chat_delivered_glyph">✓</string>
+
+    <string name="pm_audit_header">Recent Capture Sessions</string>
+    <string name="pm_audit_empty">No capture sessions on record.</string>
+    <string name="pm_audit_state_done">DONE</string>
+    <string name="pm_audit_state_live">LIVE</string>
+
+    <!-- Provisioning -->
+    <string name="pm_provisioning_header">Provisioning</string>
+    <string name="pm_server_label">TAK Server</string>
+    <string name="pm_server_disconnected">Not connected</string>
+    <string name="pm_server_connected_fmt">Connected — %1$s:%2$d</string>
+    <string name="pm_server_connected_no_port_fmt">Connected — %1$s</string>
+    <string name="pm_server_status_unavailable">Connection status unavailable</string>
+    <string name="pm_server_actions_header">Server Actions</string>
+    <string name="pm_btn_wipe_server">Wipe TAK Server</string>
+    <string name="pm_wipe_server_subtitle">Removes all device registrations. Cannot be undone.</string>
+    <string name="pm_provisioning_tools_header">Provisioning Tools</string>
+    <string name="pm_btn_install_plugin">Install Plugin via USB on TAK Server</string>
+    <string name="pm_install_plugin_subtitle">How you make a new control surface for TAK Phone</string>
+    <string name="pm_btn_install_os">Install OS via USB on TAK Server</string>
+    <string name="pm_install_os_subtitle">How you make a new TAK Phone</string>
+    <string name="pm_not_implemented">Not implemented</string>
+    <string name="pm_pin_dialog_title">Enter PIN to wipe TAK Server</string>
+    <string name="pm_pin_dialog_hint">4-digit PIN</string>
+    <string name="pm_btn_wipe_dialog_confirm">Wipe</string>
+    <string name="pm_btn_cancel">Cancel</string>
+    <string name="pm_btn_ok">OK</string>
+    <string name="pm_btn_close">Close</string>
+    <string name="pm_btn_save">Save</string>
+    <string name="pm_tailscale_header">Tailscale Token</string>
+    <string name="pm_tailscale_hint">tskey-auth-…</string>
+    <string name="pm_tailscale_stored">Stored</string>
+    <string name="pm_tailscale_not_set">Not set</string>
+    <string name="pm_tailscale_saved_toast">Tailscale token saved</string>
+    <string name="pm_tailscale_empty_toast">Token cannot be empty</string>
+    <string name="pm_wrong_pin">WRONG PIN</string>
+
+    <!-- Time -->
+    <string name="pm_time_seconds">%1$ds ago</string>
+    <string name="pm_time_minutes">%1$dm ago</string>
+    <string name="pm_time_hours">%1$dh ago</string>
+</resources>

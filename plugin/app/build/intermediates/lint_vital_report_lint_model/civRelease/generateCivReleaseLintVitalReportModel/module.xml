@@ -1,0 +1,18 @@
+<lint-module
+    format="1"
+    dir="/Users/evinrevello/Documents/Spicy/Code/TakPhoneManager-OSS/app"
+    name=":app"
+    type="APP"
+    maven="TakPhoneManager-OSS:app:unspecified"
+    agpVersion="8.13.0"
+    buildFolder="build"
+    bootClassPath="/Users/evinrevello/Library/Android/sdk/platforms/android-36/android.jar:/Users/evinrevello/Library/Android/sdk/build-tools/35.0.0/core-lambda-stubs.jar"
+    javaSourceLevel="17"
+    compileTarget="android-36">
+  <lintOptions
+      abortOnError="true"
+      absolutePaths="true"
+      checkReleaseBuilds="true"
+      explainIssues="true"/>
+  <variant name="civRelease"/>
+</lint-module>
