@@ -1,0 +1,24 @@
+diff --git a/res/xml/top_level_settings.xml b/res/xml/top_level_settings.xml
+index 1c0c7fe8360..c2be64b4dee 100644
+--- a/res/xml/top_level_settings.xml
++++ b/res/xml/top_level_settings.xml
+@@ -207,6 +207,7 @@
+             android:order="-20"
+             android:title="@string/location_settings_title"
+             android:summary="@string/location_settings_loading_app_permission_stats"
++            android:visible="false"
+             settings:highlightableMenuKey="@string/menu_key_location"
+             settings:controller="com.android.settings.location.TopLevelLocationPreferenceController"/>
+ 
+diff --git a/res/xml/top_level_settings_expressive.xml b/res/xml/top_level_settings_expressive.xml
+index 1748469d07e..565bb1256cf 100644
+--- a/res/xml/top_level_settings_expressive.xml
++++ b/res/xml/top_level_settings_expressive.xml
+@@ -202,6 +202,7 @@
+             android:order="-20"
+             android:title="@string/location_settings_title"
+             android:summary="@string/location_settings_loading_app_permission_stats"
++            android:visible="false"
+             settings:highlightableMenuKey="@string/menu_key_location"
+             settings:controller="com.android.settings.location.TopLevelLocationPreferenceController"/>
+ 

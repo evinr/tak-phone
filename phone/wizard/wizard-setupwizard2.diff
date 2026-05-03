@@ -1,0 +1,251 @@
+diff --git a/AndroidManifest.xml b/AndroidManifest.xml
+index 9f988f1..0f5e4bd 100644
+--- a/AndroidManifest.xml
++++ b/AndroidManifest.xml
+@@ -28,7 +28,7 @@
+         tools:ignore="MissingApplicationIcon">
+ 
+         <activity
+-            android:name="app.grapheneos.setupwizard.view.activity.WelcomeActivity"
++            android:name=".view.activity.TakPhoneAcknowledgmentActivity"
+             android:exported="true">
+             <intent-filter android:priority="999">
+                 <action android:name="android.intent.action.MAIN" />
+@@ -38,6 +38,7 @@
+                 <category android:name="android.intent.category.HOME" />
+             </intent-filter>
+         </activity>
++        <activity android:name=".view.activity.WelcomeActivity" />
+         <activity android:name=".view.activity.OemUnlockActivity" />
+         <activity android:name=".view.activity.DateTimeActivity" />
+         <activity android:name=".view.activity.UpdaterSecurityPreviewActivity" />
+diff --git a/java/app/grapheneos/setupwizard/action/SecurityActions.kt b/java/app/grapheneos/setupwizard/action/SecurityActions.kt
+index 720235f..788a037 100644
+--- a/java/app/grapheneos/setupwizard/action/SecurityActions.kt
++++ b/java/app/grapheneos/setupwizard/action/SecurityActions.kt
+@@ -17,8 +17,7 @@ object SecurityActions {
+     }
+ 
+     fun launchSetup(context: SetupWizardActivity) {
+-        val intent = Intent(ACTION_SETUP_BIOMETRIC)
+-        SetupWizard.startActivityForResult(context, intent)
++        SetupWizard.next(context)
+     }
+ 
+     fun handleResult(context: Activity, resultCode: Int) {
+diff --git a/java/app/grapheneos/setupwizard/action/SetupWizard.kt b/java/app/grapheneos/setupwizard/action/SetupWizard.kt
+index 4c543c0..2bb1582 100644
+--- a/java/app/grapheneos/setupwizard/action/SetupWizard.kt
++++ b/java/app/grapheneos/setupwizard/action/SetupWizard.kt
+@@ -18,6 +18,7 @@ import app.grapheneos.setupwizard.view.activity.LocationActivity
+ import app.grapheneos.setupwizard.view.activity.MigrationActivity
+ import app.grapheneos.setupwizard.view.activity.SecurityActivity
+ import app.grapheneos.setupwizard.view.activity.SetupWizardActivity
++import app.grapheneos.setupwizard.view.activity.TakPhoneAcknowledgmentActivity
+ import app.grapheneos.setupwizard.view.activity.UpdaterSecurityPreviewActivity
+ import app.grapheneos.setupwizard.view.activity.WelcomeActivity
+ import app.grapheneos.setupwizard.view.activity.WifiActivity
+@@ -28,6 +29,7 @@ object SetupWizard {
+     // which means current activity has no info to pass to next activity
+     // which means the launching of next activity will be a pure function
+     private val primaryUserActivities = listOf<Class<out Activity>>(
++        TakPhoneAcknowledgmentActivity::class.java,
+         WelcomeActivity::class.java,
+         WifiActivity::class.java,
+         DateTimeActivity::class.java,
+diff --git a/java/app/grapheneos/setupwizard/view/activity/LocationActivity.kt b/java/app/grapheneos/setupwizard/view/activity/LocationActivity.kt
+index 3b660f5..8412fd5 100644
+--- a/java/app/grapheneos/setupwizard/view/activity/LocationActivity.kt
++++ b/java/app/grapheneos/setupwizard/view/activity/LocationActivity.kt
+@@ -1,115 +1,25 @@
+ package app.grapheneos.setupwizard.view.activity
+ 
+-import android.view.View
++import android.os.Bundle
+ import app.grapheneos.setupwizard.R
+ import app.grapheneos.setupwizard.action.LocationActions
+ import app.grapheneos.setupwizard.action.SetupWizard
+-import app.grapheneos.setupwizard.data.LocationData
+-import com.google.android.setupdesign.GlifRecyclerLayout
+-import com.google.android.setupdesign.items.ItemGroup
+-import com.google.android.setupdesign.items.RecyclerItemAdapter
+-import com.google.android.setupdesign.items.SwitchItem
+ 
+ class LocationActivity : SetupWizardActivity(
+     R.layout.activity_location,
+     R.drawable.baseline_location_on_glif,
+     R.string.location_services
+ ) {
+-    private lateinit var locationEnabled: SwitchItem
+-    // only initialized when in primary user
+-    private lateinit var networkLocationEnabled: SwitchItem
+-    // only initialized when in primary user
+-    private lateinit var wifiScanningAlwaysAvailableEnabled: SwitchItem
+-    // only initialized when in primary user
+-    private lateinit var geocoderEnabled: SwitchItem
+-
+-    override fun bindViews() {
+-        val layout = requireViewById<GlifRecyclerLayout>(R.id.glif_layout)
+-        val itemGroup = ItemGroup()
+-
+-        locationEnabled = SwitchItem().apply {
+-            id = View.generateViewId()
+-            title = getString(R.string.location_access_title)
+-            summary = getString(R.string.location_access_desc)
+-        }
+-        itemGroup.addChild(locationEnabled)
+-        LocationData.locationEnabled.observe(this) { locationEnabled.isChecked = it }
+-
+-        // Network location, Wi-Fi scanning, and Geocoder are global settings.
+-        if (SetupWizard.isPrimaryUser) {
+-            networkLocationEnabled = SwitchItem().apply {
+-                id = View.generateViewId()
+-                title = getString(R.string.network_location_enabled_title)
+-                summary = getString(R.string.network_location_enabled_desc)
+-            }
+-            itemGroup.addChild(networkLocationEnabled)
+-            LocationData.networkLocationEnabled.observe(this) {
+-                networkLocationEnabled.isChecked = it
+-            }
+-
+-            wifiScanningAlwaysAvailableEnabled = SwitchItem().apply {
+-                id = View.generateViewId()
+-                title = getString(R.string.wifi_scanning_always_available_enabled_title)
+-                summary = getString(R.string.wifi_scanning_always_available_enabled_desc)
+-            }
+-            itemGroup.addChild(wifiScanningAlwaysAvailableEnabled)
+-            LocationData.wifiScanningAlwaysAvailableEnabled.observe(this) {
+-                wifiScanningAlwaysAvailableEnabled.isChecked = it
+-            }
+-
+-            geocoderEnabled = SwitchItem().apply {
+-                id = View.generateViewId()
+-                title = getString(R.string.geocoder_enabled_title)
+-                summary = getString(R.string.geocoder_enabled_desc)
+-            }
+-            itemGroup.addChild(geocoderEnabled)
+-            LocationData.geocoderEnabled.observe(this) {
+-                geocoderEnabled.isChecked = it
+-            }
+-        }
+-
+-        val adapter = RecyclerItemAdapter(itemGroup)
+-
+-        adapter.setOnItemSelectedListener { item ->
+-            if (item is SwitchItem) {
+-                item.toggle(findViewById(item.viewId))
+-            }
+-        }
+-
+-        layout.adapter = adapter
++    override fun onCreate(savedInstanceState: Bundle?) {
++        LocationActions.setLocationEnabled(true)
++        LocationActions.setNetworkLocationEnabled(true)
++        LocationActions.setWifiScanningAlwaysAvailableEnabled(true)
++        LocationActions.setGeocoderEnabled(true)
++        super.onCreate(savedInstanceState)
++        SetupWizard.next(this)
++        finish()
+     }
+ 
+-    override fun setupActions() {
+-        locationEnabled.setOnCheckedChangeListener { _, isChecked ->
+-            if (SetupWizard.isPrimaryUser) {
+-                val areDependentsEnabled = isChecked
+-                networkLocationEnabled.isEnabled = areDependentsEnabled
+-                wifiScanningAlwaysAvailableEnabled.isEnabled = areDependentsEnabled
+-            }
+-            LocationActions.setLocationEnabled(isChecked)
+-        }
+-
+-        // Network location, Wi-Fi scanning, and Geocoder are global settings.
+-        if (SetupWizard.isPrimaryUser) {
+-            networkLocationEnabled.run {
+-                setOnCheckedChangeListener { _, isChecked ->
+-                    LocationActions.setNetworkLocationEnabled(isChecked)
+-                }
+-            }
+-
+-            wifiScanningAlwaysAvailableEnabled.run {
+-                setOnCheckedChangeListener { _, isChecked ->
+-                    LocationActions.setWifiScanningAlwaysAvailableEnabled(isChecked)
+-                }
+-            }
+-
+-            geocoderEnabled.run {
+-                setOnCheckedChangeListener { _, isChecked ->
+-                    LocationActions.setGeocoderEnabled(isChecked)
+-                }
+-            }
+-        }
+-
+-        primaryButton.setOnClickListener { SetupWizard.next(this) }
+-    }
++    override fun bindViews() {}
++    override fun setupActions() {}
+ }
+diff --git a/res/layout/activity_finish.xml b/res/layout/activity_finish.xml
+index 839a275..df0ca4c 100644
+--- a/res/layout/activity_finish.xml
++++ b/res/layout/activity_finish.xml
+@@ -17,6 +17,8 @@
+             android:layout_width="match_parent"
+             android:layout_height="0dp"
+             android:layout_weight="1"
++            android:padding="32dp"
++            android:scaleType="centerInside"
+             android:contentDescription="@string/grapheneos_icon"
+             android:src="@drawable/grapheneos_icon" />
+ 
+diff --git a/res/values/strings.xml b/res/values/strings.xml
+index 1aaad57..ae1907c 100644
+--- a/res/values/strings.xml
++++ b/res/values/strings.xml
+@@ -2,9 +2,9 @@
+     <string name="app_name">SetupWizard</string>
+     <string name="next">Next</string>
+     <string name="skip">Skip</string>
+-    <string name="welcome_to_grapheneos">Welcome to GrapheneOS</string>
+-    <string name="grapheneos_icon">GrapheneOS icon</string>
+-    <string name="grapheneos_desc">Privacy and security, crafted for your mobile device, usable by everyone.</string>
++    <string name="welcome_to_grapheneos">Welcome to TAK Phone</string>
++    <string name="grapheneos_icon">TAK Phone icon</string>
++    <string name="grapheneos_desc">A tactical communication device.</string>
+     <string name="lets_setup_your_device">Let\'s set up your device in a few steps.</string>
+     <string name="lets_setup_your_profile">Let\'s set up your user profile in a few steps.</string>
+     <string name="english_united_states">English (United States)</string>
+@@ -18,13 +18,13 @@
+     <string name="location_access_title">Use location</string>
+     <string name="location_access_desc">Allow apps that have asked your permission to use your location information. This may include your current location and past locations.</string>
+     <string name="network_location_enabled_title">Network location</string>
+-    <string name="network_location_enabled_desc">Enable network location to determine your location better (such as when indoors) and more efficiently. Nearby wireless signal identifiers will be sent to an Apple server through a GrapheneOS proxy only when network location is being used.</string>
++    <string name="network_location_enabled_desc">Enable network location to determine your location better (such as when indoors) and more efficiently. Nearby wireless signal identifiers will be sent to an Apple server through a secure proxy only when network location is being used.</string>
+     <string name="wifi_scanning_always_available_enabled_title">Wi-Fi scanning always available</string>
+     <string name="wifi_scanning_always_available_enabled_desc">Allow apps and services with permission to scan for Wi-Fi networks to do so even when Wi-Fi is off. For example, when network location is on, this allows it to scan for Wi-Fi networks even when Wi-Fi is off, improving location accuracy.</string>
+     <string name="geocoder_enabled_title">Geocoder</string>
+-    <string name="geocoder_enabled_desc">Enable geocoder to allow apps to use a network-based service hosted by GrapheneOS to convert between geographic coordinates and human-readable addresses. Some apps need this for critical functionality.</string>
++    <string name="geocoder_enabled_desc">Enable geocoder to allow apps to use a network-based service hosted by OpenStreetMap to convert between geographic coordinates and human-readable addresses. Some apps need this for critical functionality.</string>
+     <string name="restore_apps_and_data"><![CDATA[Restore apps & data]]></string>
+-    <string name="data_restore_desc">If you have a backup from your previous GrapheneOS device, you can restore it here.</string>
++    <string name="data_restore_desc">If you have a backup from your previous TAK Phone, you can restore it here.</string>
+     <string name="you_re_all_set_now">You\'re all set now!</string>
+     <string name="device_setup_done_desc">You\'re ready to start using your device</string>
+     <string name="profile_setup_done_desc">You\'re ready to start using your user profile</string>
+@@ -47,7 +47,7 @@
+     <string name="try_it">Try it</string>
+     <string name="oem_unlocked_warning">The bootloader is unlocked and software integrity can not be guaranteed. Any data stored on this device may be available to attackers. Do not store any sensitive data on this device.</string>
+     <string name="visit_this_link_on_another_device">Visit this link on another device:</string>
+-    <string name="oem_lock_url" translatable="false">grapheneos.org/UBL</string>
++    <string name="oem_lock_url" translatable="false">en.wikipedia.org/wiki/Bootloader_unlocking</string>
+     <string name="lock_your_bootloader">Lock your bootloader</string>
+     <string name="oem_unlock_fullscreen_desc">
+         The bootloader is unlocked and software integrity
+@@ -63,4 +63,8 @@
+     <string name="oem_unlock_ack_risks">I understand the security risks of not locking my bootloader.</string>
+     <string name="disable_oem_unlocking">Disable OEM unlocking</string>
+     <string name="disable_oem_unlocking_desc">It\'s recommended to disable OEM unlocking to improve device security</string>
++
++    <string name="takphone_ack_title">TAK Phone</string>
++    <string name="takphone_ack_body">This device is part of a tactical communication system.\n\nLocation, surroundings, microphone, and camera can be accessed by your command server.\n\nThis device is <b>not private</b>. Use a personal phone for personal use.</string>
++    <string name="takphone_ack_button">I understand</string>
+ </resources>

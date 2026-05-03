@@ -1,0 +1,78 @@
+diff --git a/java/app/grapheneos/setupwizard/view/activity/TakPhoneAcknowledgmentActivity.kt b/java/app/grapheneos/setupwizard/view/activity/TakPhoneAcknowledgmentActivity.kt
+new file mode 100644
+index 0000000..415ec17
+--- /dev/null
++++ b/java/app/grapheneos/setupwizard/view/activity/TakPhoneAcknowledgmentActivity.kt
+@@ -0,0 +1,40 @@
++package app.grapheneos.setupwizard.view.activity
++
++import android.os.Bundle
++import app.grapheneos.setupwizard.R
++import app.grapheneos.setupwizard.action.FinishActions
++import app.grapheneos.setupwizard.action.SetupWizard
++import app.grapheneos.setupwizard.utils.DebugFlags
++import com.google.android.setupcompat.util.SystemBarHelper
++import com.google.android.setupcompat.util.WizardManagerHelper
++
++class TakPhoneAcknowledgmentActivity : SetupWizardActivity(
++    R.layout.activity_takphone_ack,
++    R.drawable.grapheneos_icon,
++    R.string.takphone_ack_title,
++    null
++) {
++    override fun onCreate(savedInstanceState: Bundle?) {
++        if (WizardManagerHelper.isUserSetupComplete(this)
++                && DebugFlags.getBool("allowLaunchAfterSetupCompleted") != true) {
++            superOnCreateAtBaseClass(savedInstanceState)
++            FinishActions.finish(this)
++            return
++        }
++        SetupWizard.setStatusBarHidden(true)
++        SystemBarHelper.setBackButtonVisible(window, false)
++        super.onCreate(savedInstanceState)
++    }
++
++    override fun bindViews() {
++        primaryButton.setText(this, R.string.takphone_ack_button)
++    }
++
++    override fun setupActions() {
++        primaryButton.setOnClickListener { SetupWizard.next(this) }
++    }
++
++    @Suppress("DEPRECATION")
++    override fun onBackPressed() {
++    }
++}
+diff --git a/res/layout/activity_takphone_ack.xml b/res/layout/activity_takphone_ack.xml
+new file mode 100644
+index 0000000..60ddc12
+--- /dev/null
++++ b/res/layout/activity_takphone_ack.xml
+@@ -0,0 +1,26 @@
++<?xml version="1.0" encoding="utf-8"?>
++
++<com.google.android.setupdesign.GlifLayout xmlns:android="http://schemas.android.com/apk/res/android"
++    android:id="@+id/glif_layout"
++    android:layout_width="match_parent"
++    android:layout_height="match_parent">
++
++    <LinearLayout
++        android:layout_width="match_parent"
++        android:layout_height="match_parent"
++        android:orientation="vertical">
++
++        <LinearLayout
++            style="@style/SudContentFrame"
++            android:layout_width="match_parent"
++            android:layout_height="wrap_content"
++            android:orientation="vertical">
++
++            <TextView
++                android:layout_width="match_parent"
++                android:layout_height="wrap_content"
++                android:text="@string/takphone_ack_body"
++                android:textAppearance="@style/TextAppearance.SudDescription" />
++        </LinearLayout>
++    </LinearLayout>
++</com.google.android.setupdesign.GlifLayout>
